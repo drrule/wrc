@@ -1,0 +1,1225 @@
+
+					<!-- WRC Self-Selection Quiz — PIECE 1: HTML + CSS -->
+<!-- Paste this into your Elementor HTML widget -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&amp;family=DM+Serif+Display&amp;display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --navy: #1a2744;
+    --navy-light: #1e3350;
+    --teal: #3d9b6e;
+    --teal-light: #4db87f;
+    --teal-pale: #eaf5ef;
+    --gold: #d4a84b;
+    --gold-light: #f0d78c;
+    --white: #ffffff;
+    --offwhite: #f8f9fb;
+    --gray-100: #f3f4f6;
+    --gray-200: #e5e7eb;
+    --gray-300: #d1d5db;
+    --gray-500: #6b7280;
+    --gray-700: #374151;
+    --gray-900: #111827;
+    --red-500: #ef4444;
+    --shadow-sm: 0 1px 2px rgba(0,0,0,0.05);
+    --shadow-md: 0 4px 12px rgba(0,0,0,0.08);
+    --shadow-lg: 0 12px 40px rgba(0,0,0,0.12);
+    --radius: 12px;
+    --radius-sm: 8px;
+    --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  .wrc-quiz-wrapper, .wrc-quiz-wrapper *, .wrc-quiz-wrapper *::before, .wrc-quiz-wrapper *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  .wrc-quiz-wrapper {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--offwhite);
+    color: var(--gray-900);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 24px 16px 80px;
+    -webkit-font-smoothing: antialiased;
+  }
+  .progress-wrapper {
+    width: 100%;
+    max-width: 640px;
+    margin-bottom: 32px;
+    opacity: 0;
+    transform: translateY(-8px);
+    animation: fadeDown 0.5s 0.2s forwards;
+  }
+  .progress-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+  }
+  .progress-label {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--gray-500);
+    letter-spacing: 0.02em;
+  }
+  .progress-step {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--teal);
+  }
+  .progress-track {
+    width: 100%;
+    height: 6px;
+    background: var(--gray-200);
+    border-radius: 99px;
+    overflow: hidden;
+  }
+  .progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--teal), var(--teal-light));
+    border-radius: 99px;
+    transition: width 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    width: 0%;
+  }
+  .quiz-card {
+    width: 100%;
+    max-width: 640px;
+    background: var(--white);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-lg);
+    overflow: hidden;
+    position: relative;
+  }
+  .card-accent {
+    height: 4px;
+    background: linear-gradient(90deg, var(--teal), var(--gold));
+  }
+  .card-body {
+    padding: 40px 36px 36px;
+  }
+  .slide {
+    display: none;
+    opacity: 0;
+    transform: translateX(24px);
+  }
+  .slide.active {
+    display: block;
+    animation: slideIn 0.4s forwards;
+  }
+  .slide.exit {
+    animation: slideOut 0.3s forwards;
+  }
+  @keyframes slideIn {
+    from { opacity: 0; transform: translateX(24px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+  @keyframes slideOut {
+    from { opacity: 1; transform: translateX(0); }
+    to { opacity: 0; transform: translateX(-24px); }
+  }
+  @keyframes fadeDown {
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .slide-eyebrow {
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--teal);
+    margin-bottom: 8px;
+  }
+  .slide-question {
+    font-family: 'DM Serif Display', serif;
+    font-size: 26px;
+    line-height: 1.25;
+    color: var(--navy);
+    margin-bottom: 8px;
+  }
+  .slide-subtext {
+    font-size: 15px;
+    color: var(--gray-500);
+    line-height: 1.5;
+    margin-bottom: 28px;
+  }
+  .options-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .option-tile {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 18px 20px;
+    border: 2px solid var(--gray-200);
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    transition: var(--transition);
+    background: var(--white);
+    user-select: none;
+  }
+  .option-tile:hover {
+    border-color: var(--teal);
+    background: var(--teal-pale);
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-sm);
+  }
+  .option-tile.selected {
+    border-color: var(--teal);
+    background: var(--teal-pale);
+    box-shadow: 0 0 0 1px var(--teal);
+  }
+  .option-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--gray-100);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    flex-shrink: 0;
+    transition: var(--transition);
+  }
+  .option-tile.selected .option-icon,
+  .option-tile:hover .option-icon {
+    background: var(--teal);
+    color: white;
+  }
+  .option-text h4 {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--gray-900);
+    margin-bottom: 2px;
+  }
+  .option-text p {
+    font-size: 13px;
+    color: var(--gray-500);
+    line-height: 1.4;
+  }
+  .checkbox-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .checkbox-tile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 16px;
+    border: 2px solid var(--gray-200);
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    transition: var(--transition);
+    background: var(--white);
+    user-select: none;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--gray-700);
+  }
+  .checkbox-tile:hover {
+    border-color: var(--teal);
+    background: var(--teal-pale);
+  }
+  .checkbox-tile.selected {
+    border-color: var(--teal);
+    background: var(--teal-pale);
+    color: var(--navy);
+  }
+  .check-indicator {
+    width: 22px;
+    height: 22px;
+    border: 2px solid var(--gray-300);
+    border-radius: 4px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: var(--transition);
+    font-size: 14px;
+    color: transparent;
+  }
+  .checkbox-tile.selected .check-indicator {
+    background: var(--teal);
+    border-color: var(--teal);
+    color: white;
+  }
+  .form-group {
+    margin-bottom: 18px;
+  }
+  .form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--gray-700);
+    margin-bottom: 6px;
+  }
+  .form-group input, .form-group select {
+    width: 100%;
+    padding: 14px 16px;
+    font-family: inherit;
+    font-size: 15px;
+    border: 2px solid var(--gray-200);
+    border-radius: var(--radius-sm);
+    outline: none;
+    transition: var(--transition);
+    background: var(--white);
+    color: var(--gray-900);
+  }
+  .form-group input:focus, .form-group select:focus {
+    border-color: var(--teal);
+    box-shadow: 0 0 0 3px rgba(42, 157, 143, 0.12);
+  }
+  .form-group input.error {
+    border-color: var(--red-500);
+  }
+  .form-error {
+    font-size: 12px;
+    color: var(--red-500);
+    margin-top: 4px;
+    display: none;
+  }
+  .form-group input.error + .form-error {
+    display: block;
+  }
+  .btn-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 28px;
+    gap: 12px;
+  }
+  .btn {
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 14px 28px;
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    transition: var(--transition);
+    border: none;
+    outline: none;
+  }
+  .btn-primary {
+    background: var(--teal);
+    color: white;
+    box-shadow: 0 2px 8px rgba(42, 157, 143, 0.3);
+  }
+  .btn-primary:hover {
+    background: var(--teal-light);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 16px rgba(42, 157, 143, 0.35);
+  }
+  .btn-primary:disabled {
+    background: var(--gray-300);
+    color: var(--gray-500);
+    cursor: not-allowed;
+    box-shadow: none;
+    transform: none;
+  }
+  .btn-back {
+    background: transparent;
+    color: var(--gray-500);
+    padding: 14px 20px;
+  }
+  .btn-back:hover {
+    color: var(--gray-700);
+    background: var(--gray-100);
+  }
+  .btn-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--teal);
+    color: white;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 700;
+    padding: 18px 36px;
+    border-radius: var(--radius-sm);
+    border: none;
+    cursor: pointer;
+    transition: var(--transition);
+    box-shadow: 0 4px 20px rgba(42, 157, 143, 0.35);
+    text-decoration: none;
+  }
+  .btn-cta:hover {
+    background: var(--teal-light);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 30px rgba(42, 157, 143, 0.4);
+  }
+  .btn-cta-secondary {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: transparent;
+    color: var(--teal);
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 12px 24px;
+    border-radius: var(--radius-sm);
+    border: 2px solid var(--teal);
+    cursor: pointer;
+    transition: var(--transition);
+    text-decoration: none;
+    margin-top: 12px;
+  }
+  .btn-cta-secondary:hover {
+    background: var(--teal-pale);
+    transform: translateY(-1px);
+  }
+  .result-card {
+    text-align: center;
+    padding: 12px 0 0;
+  }
+  .result-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--teal-pale);
+    color: var(--teal);
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    padding: 8px 16px;
+    border-radius: 99px;
+    margin-bottom: 20px;
+  }
+  .result-title {
+    font-family: 'DM Serif Display', serif;
+    font-size: 30px;
+    color: var(--navy);
+    margin-bottom: 12px;
+    line-height: 1.2;
+  }
+  .result-description {
+    font-size: 16px;
+    color: var(--gray-500);
+    line-height: 1.6;
+    margin-bottom: 32px;
+    max-width: 480px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .result-features {
+    text-align: left;
+    background: var(--offwhite);
+    border-radius: var(--radius-sm);
+    padding: 24px;
+    margin-bottom: 32px;
+  }
+  .result-features h4 {
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--gray-500);
+    margin-bottom: 16px;
+  }
+  .feature-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 14px;
+  }
+  .feature-item:last-child { margin-bottom: 0; }
+  .feature-check {
+    width: 22px;
+    height: 22px;
+    background: var(--teal);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 12px;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+  .feature-item p {
+    font-size: 15px;
+    color: var(--gray-700);
+    line-height: 1.45;
+  }
+  .trust-strip {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px solid var(--gray-200);
+    flex-wrap: wrap;
+  }
+  .trust-item {
+    text-align: center;
+  }
+  .trust-item .trust-num {
+    font-family: 'DM Serif Display', serif;
+    font-size: 22px;
+    color: var(--navy);
+  }
+  .trust-item .trust-label {
+    font-size: 12px;
+    color: var(--gray-500);
+    font-weight: 500;
+  }
+  .persistent-trust {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: var(--white);
+    border-top: 1px solid var(--gray-200);
+    padding: 10px 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    z-index: 100;
+    box-shadow: 0 -2px 8px rgba(0,0,0,0.06);
+    font-size: 12px;
+    color: var(--gray-500);
+    transition: opacity 0.3s ease;
+  }
+  .persistent-trust .pt-stat {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-weight: 500;
+  }
+  .persistent-trust .pt-stat strong {
+    color: var(--navy);
+    font-weight: 700;
+  }
+  .persistent-trust .pt-divider {
+    width: 1px;
+    height: 16px;
+    background: var(--gray-200);
+  }
+  .validation-msg {
+    background: linear-gradient(135deg, #f0fdf4, #ecfdf5);
+    border: 1px solid #bbf7d0;
+    border-radius: var(--radius-sm);
+    padding: 16px 20px;
+    margin-top: 20px;
+    opacity: 0;
+    transform: translateY(8px);
+    animation: fadeIn 0.5s 0.2s forwards;
+    display: none;
+  }
+  .validation-msg.visible {
+    display: block;
+  }
+  .validation-msg p {
+    font-size: 14px;
+    color: #166534;
+    line-height: 1.5;
+    margin: 0;
+  }
+  .validation-msg p strong {
+    color: #15803d;
+  }
+  /* TAYA FAQ styles (results page) */
+  .taya-section {
+    text-align: left;
+    margin-bottom: 28px;
+  }
+  .taya-section-label {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--teal);
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .taya-item {
+    border: 1px solid var(--gray-200);
+    border-radius: var(--radius-sm);
+    margin-bottom: 10px;
+    overflow: hidden;
+    transition: var(--transition);
+  }
+  .taya-item.highlighted {
+    border-color: var(--teal);
+    box-shadow: 0 0 0 1px var(--teal);
+  }
+  .taya-q {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 18px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--navy);
+    background: var(--white);
+    transition: var(--transition);
+    gap: 12px;
+    user-select: none;
+  }
+  .taya-q:hover { background: var(--gray-100); }
+  .taya-item.highlighted .taya-q {
+    background: var(--teal-pale);
+  }
+  .taya-chevron {
+    flex-shrink: 0;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    color: var(--gray-500);
+    transition: transform 0.3s ease;
+  }
+  .taya-item.open .taya-chevron {
+    transform: rotate(180deg);
+  }
+  .taya-a {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.35s ease, padding 0.35s ease;
+    padding: 0 18px;
+    background: var(--offwhite);
+  }
+  .taya-item.open .taya-a {
+    max-height: 300px;
+    padding: 16px 18px;
+  }
+  .taya-a p {
+    font-size: 14px;
+    color: var(--gray-700);
+    line-height: 1.6;
+    margin: 0;
+  }
+  .taya-badge {
+    display: inline-block;
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    background: var(--teal);
+    color: white;
+    padding: 3px 8px;
+    border-radius: 4px;
+    margin-left: 8px;
+    vertical-align: middle;
+  }
+  .taya-patient-quote {
+    background: var(--offwhite);
+    border-left: 3px solid var(--gold);
+    border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+    padding: 16px 20px;
+    margin-bottom: 28px;
+    text-align: left;
+  }
+  .taya-patient-quote p {
+    font-size: 14px;
+    font-style: italic;
+    color: var(--gray-700);
+    line-height: 1.6;
+    margin: 0 0 8px;
+  }
+  .taya-patient-quote .quote-attr {
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 600;
+    color: var(--gray-500);
+  }
+
+  /* ===== EXPANDABLE CONCERN TILES (Slide 5) ===== */
+  .concern-tile {
+    border: 2px solid var(--gray-200);
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    transition: var(--transition);
+    background: var(--white);
+    user-select: none;
+    overflow: hidden;
+  }
+  .concern-tile:hover {
+    border-color: var(--teal);
+    box-shadow: var(--shadow-sm);
+  }
+  .concern-tile.expanded {
+    border-color: var(--teal);
+    box-shadow: 0 0 0 1px var(--teal), var(--shadow-md);
+  }
+  .concern-tile-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 18px 20px;
+    transition: var(--transition);
+  }
+  .concern-tile:hover .concern-tile-header,
+  .concern-tile.expanded .concern-tile-header {
+    background: var(--teal-pale);
+  }
+  .concern-tile .option-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--gray-100);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    flex-shrink: 0;
+    transition: var(--transition);
+  }
+  .concern-tile:hover .option-icon,
+  .concern-tile.expanded .option-icon {
+    background: var(--teal);
+    color: white;
+  }
+  .concern-tile .option-text h4 {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--gray-900);
+    margin-bottom: 2px;
+  }
+  .concern-tile .option-text p {
+    font-size: 13px;
+    color: var(--gray-500);
+    line-height: 1.4;
+  }
+  .concern-expand {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+  }
+  .concern-tile.expanded .concern-expand {
+    max-height: 600px;
+  }
+  .concern-expand-inner {
+    padding: 0 20px 20px;
+  }
+  .concern-answer {
+    background: var(--offwhite);
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+    margin-bottom: 14px;
+  }
+  .concern-answer p {
+    font-size: 14px;
+    color: var(--gray-700);
+    line-height: 1.6;
+    margin: 0;
+  }
+  .concern-quote {
+    border-left: 3px solid var(--gold);
+    padding: 12px 16px;
+    margin-bottom: 16px;
+    background: transparent;
+  }
+  .concern-quote p {
+    font-size: 13px;
+    font-style: italic;
+    color: var(--gray-700);
+    line-height: 1.5;
+    margin: 0 0 4px;
+  }
+  .concern-quote .cq-attr {
+    font-size: 11px;
+    font-style: normal;
+    font-weight: 600;
+    color: var(--gray-500);
+  }
+  .concern-ctas {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .concern-cta-ready {
+    flex: 1;
+    min-width: 180px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    background: var(--teal);
+    color: white;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 14px 20px;
+    border-radius: var(--radius-sm);
+    border: none;
+    cursor: pointer;
+    transition: var(--transition);
+    text-decoration: none;
+    box-shadow: 0 2px 8px rgba(42, 157, 143, 0.3);
+  }
+  .concern-cta-ready:hover {
+    background: var(--teal-light);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 16px rgba(42, 157, 143, 0.35);
+  }
+  .concern-cta-talk {
+    flex: 1;
+    min-width: 180px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    background: transparent;
+    color: var(--teal);
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 14px 20px;
+    border-radius: var(--radius-sm);
+    border: 2px solid var(--teal);
+    cursor: pointer;
+    transition: var(--transition);
+    text-decoration: none;
+  }
+  .concern-cta-talk:hover {
+    background: var(--teal-pale);
+    transform: translateY(-1px);
+  }
+  /* Ready-now tile (highlighted green) */
+  .concern-tile.ready-tile {
+    border-color: var(--teal);
+    background: var(--teal-pale);
+  }
+  .concern-tile.ready-tile .concern-tile-header {
+    background: var(--teal-pale);
+  }
+  .concern-tile.ready-tile .option-icon {
+    background: var(--teal);
+    color: white;
+  }
+  .concern-tile.ready-tile .option-text h4 {
+    color: var(--teal);
+  }
+
+  .consent-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 20px;
+    padding: 14px 16px;
+    background: var(--gray-100);
+    border-radius: var(--radius-sm);
+  }
+  .consent-row input[type="checkbox"] {
+    margin-top: 3px;
+    width: 18px;
+    height: 18px;
+    accent-color: var(--teal);
+    flex-shrink: 0;
+    cursor: pointer;
+  }
+  .consent-row label {
+    font-size: 13px;
+    color: var(--gray-500);
+    line-height: 1.45;
+    cursor: pointer;
+  }
+  .spinner {
+    display: none;
+    width: 32px;
+    height: 32px;
+    border: 3px solid var(--gray-200);
+    border-top-color: var(--teal);
+    border-radius: 50%;
+    animation: spin 0.7s linear infinite;
+    margin: 20px auto;
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @media (max-width: 600px) {
+    .card-body { padding: 28px 20px 24px; }
+    .slide-question { font-size: 22px; }
+    .checkbox-grid { grid-template-columns: 1fr; }
+    .result-title { font-size: 24px; }
+    .trust-strip { gap: 20px; }
+    .btn { padding: 14px 20px; font-size: 14px; }
+    .btn-cta { padding: 16px 28px; font-size: 15px; }
+    .persistent-trust { gap: 14px; font-size: 11px; padding: 8px 12px; }
+    .concern-ctas { flex-direction: column; }
+    .concern-cta-ready, .concern-cta-talk { min-width: unset; }
+  }
+</style>
+
+<div class="wrc-quiz-wrapper">
+
+<!-- PROGRESS -->
+<div class="progress-wrapper" id="progressWrapper">
+  <div class="progress-meta">
+    <span class="progress-label">Your personalized recommendation</span>
+    <span class="progress-step" id="progressStep">1 of 6</span>
+  </div>
+  <div class="progress-track">
+    <div class="progress-fill" id="progressFill"></div>
+  </div>
+</div>
+
+<!-- QUIZ CARD -->
+<div class="quiz-card" id="GetStarted">
+  <div class="card-accent"></div>
+  <div class="card-body">
+
+    <!-- SLIDE 1: GENDER -->
+    <div class="slide active" id="slide-1">
+      <div class="slide-eyebrow">Let's get started</div>
+      <h2 class="slide-question">Which best describes you?</h2>
+      <p class="slide-subtext">We'll tailor everything from here based on your answer.</p>
+      <div class="options-grid" data-field="gender">
+        <div class="option-tile" data-value="male">
+          <div class="option-icon">♂</div>
+          <div class="option-text">
+            <h4>Male</h4>
+            <p>Testosterone optimization &amp; men's health</p>
+          </div>
+        </div>
+        <div class="option-tile" data-value="female">
+          <div class="option-icon">♀</div>
+          <div class="option-text">
+            <h4>Female</h4>
+            <p>Hormone balance, perimenopause &amp; menopause support</p>
+          </div>
+        </div>
+      </div>
+      <div class="btn-row">
+        <span></span>
+        <button class="btn btn-primary" id="btn-next-1" disabled style="display:none">Continue →</button>
+      </div>
+    </div>
+
+    <!-- SLIDE 2: SITUATION -->
+    <div class="slide" id="slide-2">
+      <div class="slide-eyebrow">Your situation</div>
+      <h2 class="slide-question">What best describes where you are right now?</h2>
+      <p class="slide-subtext">This helps us point you to exactly the right path — no wasted time.</p>
+      <div class="options-grid" data-field="situation">
+        <div class="option-tile" data-value="new">
+          <div class="option-icon">🔍</div>
+          <div class="option-text">
+            <h4>I'm experiencing symptoms</h4>
+            <p>I think I may need hormone therapy but haven't started yet</p>
+          </div>
+        </div>
+        <div class="option-tile" data-value="transfer">
+          <div class="option-icon">🔄</div>
+          <div class="option-text">
+            <h4>I'm with another clinic but want to switch</h4>
+            <p>I'm currently on HRT/TRT but unhappy with my provider</p>
+          </div>
+        </div>
+        <div class="option-tile" data-value="self-managing">
+          <div class="option-icon">💉</div>
+          <div class="option-text">
+            <h4>I'm managing my own hormones</h4>
+            <p>I have my own source but want professional lab monitoring</p>
+          </div>
+        </div>
+        <div class="option-tile" data-value="exploring">
+          <div class="option-icon">💬</div>
+          <div class="option-text">
+            <h4>Just exploring my options</h4>
+            <p>I'm curious but not sure if this is right for me yet</p>
+          </div>
+        </div>
+      </div>
+      <div class="btn-row">
+        <button class="btn btn-back" onclick="goBack()">← Back</button>
+        <button class="btn btn-primary" id="btn-next-2" disabled style="display:none">Continue →</button>
+      </div>
+    </div>
+
+    <!-- SLIDE 3: SYMPTOMS (new patients) -->
+    <div class="slide" id="slide-3-new">
+      <div class="slide-eyebrow">Your symptoms</div>
+      <h2 class="slide-question" id="symptom-headline">What are you experiencing?</h2>
+      <p class="slide-subtext">Select all that apply. This helps our team understand your needs before your first conversation.</p>
+      <div class="checkbox-grid" id="symptom-grid" data-field="symptoms">
+      </div>
+      <div class="validation-msg" id="symptomValidation">
+        <p id="symptomReassurance"><strong>You're not imagining this.</strong> These symptoms are real, they're treatable, and you don't have to keep pushing through them. Thousands of patients came to us feeling exactly this way.</p>
+      </div>
+      <div class="btn-row">
+        <button class="btn btn-back" onclick="goBack()">← Back</button>
+        <button class="btn btn-primary" id="btn-next-3-new" disabled>Continue →</button>
+      </div>
+    </div>
+
+    <!-- SLIDE 3: TRANSFER REASON -->
+    <div class="slide" id="slide-3-transfer">
+      <div class="slide-eyebrow">Your transfer</div>
+      <h2 class="slide-question">What's driving you to switch?</h2>
+      <p class="slide-subtext">Select all that apply — we hear these often and know how to make the transition seamless.</p>
+      <div class="checkbox-grid" data-field="transfer_reasons">
+        <div class="checkbox-tile" data-value="shipping_delays">
+          <div class="check-indicator">✓</div>
+          Shipping delays
+        </div>
+        <div class="checkbox-tile" data-value="communication">
+          <div class="check-indicator">✓</div>
+          Can't reach anyone
+        </div>
+        <div class="checkbox-tile" data-value="cost">
+          <div class="check-indicator">✓</div>
+          Cost surprises
+        </div>
+        <div class="checkbox-tile" data-value="quality">
+          <div class="check-indicator">✓</div>
+          Poor quality of care
+        </div>
+        <div class="checkbox-tile" data-value="closing">
+          <div class="check-indicator">✓</div>
+          Clinic closing or unstable
+        </div>
+        <div class="checkbox-tile" data-value="not_listening">
+          <div class="check-indicator">✓</div>
+          They don't listen
+        </div>
+        <div class="checkbox-tile" data-value="cookie_cutter">
+          <div class="check-indicator">✓</div>
+          Cookie-cutter protocol
+        </div>
+        <div class="checkbox-tile" data-value="other_transfer">
+          <div class="check-indicator">✓</div>
+          Other
+        </div>
+      </div>
+      <div class="btn-row">
+        <button class="btn btn-back" onclick="goBack()">← Back</button>
+        <button class="btn btn-primary" id="btn-next-3-transfer" disabled>Continue →</button>
+      </div>
+    </div>
+
+    <!-- SLIDE 3: SELF-MANAGING -->
+    <div class="slide" id="slide-3-self">
+      <div class="slide-eyebrow">Your situation</div>
+      <h2 class="slide-question">How long have you been self-managing?</h2>
+      <p class="slide-subtext">No judgment — we work with a lot of people in your position and just want to make sure you're safe.</p>
+      <div class="options-grid" data-field="self_duration">
+        <div class="option-tile" data-value="under_6mo">
+          <div class="option-icon">📅</div>
+          <div class="option-text">
+            <h4>Less than 6 months</h4>
+          </div>
+        </div>
+        <div class="option-tile" data-value="6mo_1yr">
+          <div class="option-icon">📅</div>
+          <div class="option-text">
+            <h4>6 months – 1 year</h4>
+          </div>
+        </div>
+        <div class="option-tile" data-value="1yr_plus">
+          <div class="option-icon">📅</div>
+          <div class="option-text">
+            <h4>Over a year</h4>
+          </div>
+        </div>
+      </div>
+      <div class="btn-row">
+        <button class="btn btn-back" onclick="goBack()">← Back</button>
+        <button class="btn btn-primary" id="btn-next-3-self" disabled style="display:none">Continue →</button>
+      </div>
+    </div>
+
+    <!-- SLIDE 4: DURATION / URGENCY -->
+    <div class="slide" id="slide-4">
+      <div class="slide-eyebrow" id="s4-eyebrow">Timeline</div>
+      <h2 class="slide-question" id="s4-headline">How long have you been dealing with this?</h2>
+      <p class="slide-subtext" id="s4-subtext">Understanding your timeline helps us prioritize your care.</p>
+      <div class="options-grid" id="s4-options" data-field="duration">
+      </div>
+      <div class="btn-row">
+        <button class="btn btn-back" onclick="goBack()">← Back</button>
+        <button class="btn btn-primary" id="btn-next-4" disabled style="display:none">Continue →</button>
+      </div>
+    </div>
+
+    <!-- SLIDE 5: BIGGEST CONCERN (Expandable) -->
+    <div class="slide" id="slide-5">
+      <div class="slide-eyebrow">One more thing</div>
+      <h2 class="slide-question">What's your biggest concern right now?</h2>
+      <p class="slide-subtext">Tap a concern to see how we handle it — or skip straight ahead if you're ready.</p>
+      <div class="options-grid" id="concern-grid">
+        <!-- "No concerns" fast-lane tile at top -->
+        <div class="concern-tile ready-tile" data-concern="no_concerns">
+          <div class="concern-tile-header">
+            <div class="option-icon">🚀</div>
+            <div class="option-text">
+              <h4 style="color: var(--teal);">No concerns — let's get started!</h4>
+              <p>I've done my research, I'm ready to go</p>
+            </div>
+          </div>
+        </div>
+        <!-- Expandable concern tiles — answers injected by JS -->
+        <div class="concern-tile" data-concern="cost">
+          <div class="concern-tile-header">
+            <div class="option-icon">💰</div>
+            <div class="option-text">
+              <h4>Cost and no insurance coverage</h4>
+              <p>I need to know exactly what I'm paying</p>
+            </div>
+          </div>
+          <div class="concern-expand"><div class="concern-expand-inner" id="expand-cost"></div></div>
+        </div>
+        <div class="concern-tile" data-concern="safety">
+          <div class="concern-tile-header">
+            <div class="option-icon">🛡️</div>
+            <div class="option-text">
+              <h4>Safety and side effects</h4>
+              <p>I want to make sure this is safe long-term</p>
+            </div>
+          </div>
+          <div class="concern-expand"><div class="concern-expand-inner" id="expand-safety"></div></div>
+        </div>
+        <div class="concern-tile" data-concern="legitimacy">
+          <div class="concern-tile-header">
+            <div class="option-icon">✅</div>
+            <div class="option-text">
+              <h4>Is this clinic legitimate?</h4>
+              <p>I've seen too many shady operations online</p>
+            </div>
+          </div>
+          <div class="concern-expand"><div class="concern-expand-inner" id="expand-legitimacy"></div></div>
+        </div>
+        <div class="concern-tile" data-concern="telemedicine">
+          <div class="concern-tile-header">
+            <div class="option-icon">📱</div>
+            <div class="option-text">
+              <h4>Telemedicine vs. in-person</h4>
+              <p>Can I really get proper care without being seen in person?</p>
+            </div>
+          </div>
+          <div class="concern-expand"><div class="concern-expand-inner" id="expand-telemedicine"></div></div>
+        </div>
+        <div class="concern-tile" data-concern="commitment">
+          <div class="concern-tile-header">
+            <div class="option-icon">⏳</div>
+            <div class="option-text">
+              <h4>Lifetime commitment</h4>
+              <p>I'm not sure I'm ready for something ongoing</p>
+            </div>
+          </div>
+          <div class="concern-expand"><div class="concern-expand-inner" id="expand-commitment"></div></div>
+        </div>
+        <div class="concern-tile" data-concern="unsure_need">
+          <div class="concern-tile-header">
+            <div class="option-icon">🤔</div>
+            <div class="option-text">
+              <h4>Not sure I actually need this</h4>
+              <p>Maybe my symptoms are just normal aging</p>
+            </div>
+          </div>
+          <div class="concern-expand"><div class="concern-expand-inner" id="expand-unsure_need"></div></div>
+        </div>
+        <!-- Bottom catch-all -->
+        <div class="concern-tile ready-tile" data-concern="no_concerns">
+          <div class="concern-tile-header">
+            <div class="option-icon">✓</div>
+            <div class="option-text">
+              <h4 style="color: var(--teal);">Actually, none of these — I'm ready</h4>
+              <p>Skip to my personalized recommendation</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="btn-row">
+        <button class="btn btn-back" onclick="goBack()">← Back</button>
+        <button class="btn btn-primary" id="btn-next-5" disabled style="display:none">Continue →</button>
+      </div>
+    </div>
+
+    <!-- SLIDE: TRANSFER FORM (collect name + email, redirect with params) -->
+    <div class="slide" id="slide-transfer-form">
+      <div id="transfer-urgency-banner"></div>
+      <div class="slide-eyebrow">Almost there</div>
+      <h2 class="slide-question">Let's get your transfer started.</h2>
+      <p class="slide-subtext">Enter your name and email so our team can prioritize your transfer — no gaps in your care.</p>
+      <div class="form-group">
+        <label for="transferFirstName">First Name</label>
+        <input type="text" id="transferFirstName" placeholder="Your first name" autocomplete="given-name">
+        <div class="form-error">Please enter your first name</div>
+      </div>
+      <div class="form-group">
+        <label for="transferLastName">Last Name</label>
+        <input type="text" id="transferLastName" placeholder="Your last name" autocomplete="family-name">
+        <div class="form-error">Please enter your last name</div>
+      </div>
+      <div class="form-group">
+        <label for="transferEmail">Email</label>
+        <input type="email" id="transferEmail" placeholder="you@example.com" autocomplete="email">
+        <div class="form-error">Please enter a valid email</div>
+      </div>
+      <div class="btn-row">
+        <button class="btn btn-back" onclick="goBack()">← Back</button>
+        <button class="btn btn-primary" id="btn-transfer-submit" disabled>Start My Transfer →</button>
+      </div>
+    </div>
+
+    <!-- SLIDE 6: CONTACT INFO -->
+    <div class="slide" id="slide-6">
+      <div class="slide-eyebrow" id="s6-eyebrow">Almost there</div>
+      <h2 class="slide-question" id="s6-headline">Where should we send your results?</h2>
+      <p class="slide-subtext" id="s6-subtext">We'll use this to get your labs ordered and schedule your consultation with one of our hormone specialists.</p>
+      <div id="s6-pricing-context" style="background:#f0faf4;border:1px solid #d1e7dd;border-radius:8px;padding:16px 20px;margin:0 0 20px;text-align:left;font-size:14px;line-height:1.6;color:#2d3436;display:none;">
+        <div id="s6-pricing-text"></div>
+        <div style="margin-top:10px;font-size:13px;color:#636e72;" id="s6-faq-link"></div>
+      </div>
+      <div class="form-group">
+        <label for="firstName">First Name</label>
+        <input type="text" id="firstName" placeholder="Your first name" autocomplete="given-name">
+        <div class="form-error">Please enter your first name</div>
+      </div>
+      <div class="form-group">
+        <label for="lastName">Last Name</label>
+        <input type="text" id="lastName" placeholder="Your last name" autocomplete="family-name">
+        <div class="form-error">Please enter your last name</div>
+      </div>
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="you@example.com" autocomplete="email">
+        <div class="form-error">Please enter a valid email</div>
+      </div>
+      <div class="form-group">
+        <label for="phone">Phone</label>
+        <input type="tel" id="phone" placeholder="(555) 555-5555" autocomplete="tel">
+        <div class="form-error">Please enter your phone number</div>
+      </div>
+      <div class="consent-row">
+        <input type="checkbox" id="smsConsent">
+        <label for="smsConsent">I consent to receive text messages from Wittmer Rejuvenation Clinic regarding my care. Message &amp; data rates may apply. Reply STOP to opt out.</label>
+      </div>
+      <div class="btn-row">
+        <button class="btn btn-back" onclick="goBack()">← Back</button>
+        <button class="btn btn-primary" id="btn-submit" disabled>See My Results →</button>
+      </div>
+      <div class="spinner" id="submitSpinner"></div>
+    </div>
+
+    <!-- SLIDE 7: RESULTS -->
+    <div class="slide" id="slide-7">
+      <div class="result-card" id="resultContent">
+      </div>
+    </div>
+
+  </div>
+</div>
+
+</div><!-- end .wrc-quiz-wrapper -->
+
+<!-- PERSISTENT SOCIAL PROOF FOOTER -->
+<div class="persistent-trust" id="persistentTrust">
+  <div class="pt-stat">⭐ <strong>836+</strong> Google Reviews</div>
+  <div class="pt-divider"></div>
+  <div class="pt-stat"><strong>96.5%</strong> Five-Star</div>
+  <div class="pt-divider"></div>
+  <div class="pt-stat">🇺🇸 All <strong>50</strong> States</div>
+</div>				
