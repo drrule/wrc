@@ -1,7 +1,7 @@
 /**
  * Article content, carried into the article template word for word.
  * Inline formatting in text: **bold** and [link text](/path/). Nothing else.
- * Batch 2 (Dec 18, 2026): the three approved rewrites from the keyword map.
+ * Batch 2 (Dec 18, 2026): the three approved rewrites from the keyword map, plus the corrected DHEA article.
  */
 import type { Article } from "./types";
 
@@ -456,6 +456,156 @@ export const ARTICLES_BATCH_2: Article[] = [
       {
         "label": "Wolfe 2017, JISSN",
         "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5568273"
+      }
+    ]
+  },
+  {
+    "slug": "why-men-should-take-dhea-alongside-their-trt-regimen-a-comprehensive-guide-to-maximizing-hormone-health",
+    "title": "DHEA With TRT: Should You Take Both? What the Research Shows",
+    "description": "Thinking about DHEA with TRT? Studies in men show DHEA can raise estrogen without raising testosterone. Here is what it does, what it does not, and what to ask.",
+    "h1": "Should You Take DHEA With TRT? What the Research Shows",
+    "redirectsFrom": [],
+    "blocks": [
+      {
+        "type": "p",
+        "text": "For most men on testosterone therapy, DHEA adds little and can raise estrogen. In studies of men, DHEA raised estrogen levels and did not raise testosterone. If you are on TRT, your testosterone is already being replaced, so DHEA is not needed to support it."
+      },
+      {
+        "type": "p",
+        "text": "If you are thinking about adding DHEA, talk with your hormone specialist first and have your levels checked. That way any change shows up on your labs instead of in how you feel."
+      },
+      {
+        "type": "h2",
+        "text": "What DHEA is"
+      },
+      {
+        "type": "p",
+        "text": "DHEA (dehydroepiandrosterone) is a hormone made mainly by your adrenal glands. Your body uses it to make other hormones, including testosterone and estrogen. DHEA levels peak in early adulthood and fall slowly with age."
+      },
+      {
+        "type": "p",
+        "text": "In the United States, DHEA is sold as a dietary supplement, so it does not go through drug approval, and product quality varies. Many sports bodies, including the NCAA, ban it."
+      },
+      {
+        "type": "h2",
+        "text": "What the research shows in men"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Study",
+          "Who",
+          "What they found"
+        ],
+        "rows": [
+          [
+            "Arlt and colleagues, 1999",
+            "14 healthy men, average age about 59, with low DHEA levels",
+            "Testosterone and DHT did not change. Estrogen levels rose."
+          ],
+          [
+            "Nair and colleagues, 2006 (New England Journal of Medicine)",
+            "87 men and 57 women aged 60 and older, treated for 2 years",
+            "No measurable gains in body fat, physical performance, insulin sensitivity or quality of life. A small rise in bone density at one site."
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Smaller studies have tested DHEA for mood and other uses, with mixed results. None show that adding DHEA to TRT improves energy, libido, muscle or body fat beyond what testosterone therapy already does."
+      },
+      {
+        "type": "h2",
+        "text": "DHEA and estrogen on TRT"
+      },
+      {
+        "type": "p",
+        "text": "On TRT, some testosterone is naturally converted to estradiol, a form of estrogen. DHEA adds another path to estrogen. It does not block that conversion."
+      },
+      {
+        "type": "p",
+        "text": "DHEA is also not a substitute for medicines that lower estrogen. Medical references note that DHEA may work against aromatase inhibitors such as anastrozole. On TRT, estradiol is managed from your labs by your hormone specialist, not with a supplement."
+      },
+      {
+        "type": "h2",
+        "text": "Possible side effects and interactions"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Acne and oily skin",
+          "Hair changes",
+          "Mood changes, and in rare reports mania, especially with antidepressants",
+          "Breast tissue growth in men, a known effect of higher estrogen",
+          "Possible effects on cholesterol, including lower HDL",
+          "Possible stimulation of hormone-sensitive cancers, including prostate cancer",
+          "More bleeding risk in people taking blood thinners"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Because DHEA is a hormone, these effects are more likely at higher amounts and over longer use."
+      },
+      {
+        "type": "h2",
+        "text": "If you are thinking about adding DHEA"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Tell your hormone specialist before you start, and list every supplement you take.",
+          "Ask about checking DHEA-S, estradiol and testosterone, so there is a baseline to compare against.",
+          "Do not start, stop or change a supplement on your own while on TRT.",
+          "If DHEA is approved for you, choose a product tested by an independent lab, since quality varies."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can you take DHEA with TRT?",
+        "a": "Some people do, but there is little evidence it adds benefit, and it can raise estrogen. Talk with your hormone specialist before adding it."
+      },
+      {
+        "q": "Does DHEA increase testosterone?",
+        "a": "In studies of men, DHEA raised DHEA-S and estrogen levels but did not reliably raise testosterone."
+      },
+      {
+        "q": "Does DHEA lower estrogen?",
+        "a": "No. Your body can turn DHEA into estrogen, and studies in men show estrogen levels rise."
+      },
+      {
+        "q": "Can DHEA replace an aromatase inhibitor?",
+        "a": "No. DHEA may work against these medicines. Estrogen on TRT is managed from your labs by your hormone specialist."
+      },
+      {
+        "q": "Is DHEA safe?",
+        "a": "DHEA is a hormone sold as a supplement, and quality varies. It can cause side effects and interacts with some medicines. Ask your hormone specialist whether it makes sense for you."
+      }
+    ],
+    "cta": {
+      "heading": "Questions about your levels?",
+      "text": "WRC’s hormone specialists look at your symptoms and your labs together, including estradiol. Take [the 90-second quiz](/#GetStarted) to see whether WRC is a fit."
+    },
+    "sources": [
+      {
+        "label": "Arlt 1999, Journal of Clinical Endocrinology and Metabolism",
+        "href": "https://pubmed.ncbi.nlm.nih.gov/10372727/"
+      },
+      {
+        "label": "Nair 2006, New England Journal of Medicine",
+        "href": "https://pubmed.ncbi.nlm.nih.gov/17050889"
+      },
+      {
+        "label": "Dehydroepiandrosterone (DHEA), Merck Manual",
+        "href": "https://www.merckmanuals.com/home/special-subjects/dietary-supplements-and-vitamins/dehydroepiandrosterone-dhea"
+      },
+      {
+        "label": "DHEA, Mayo Clinic",
+        "href": "https://www.mayoclinic.org/drugs-supplements-dhea/art-20364199"
+      },
+      {
+        "label": "Dehydroepiandrosterone, Memorial Sloan Kettering",
+        "href": "https://mskcc.org/cancer-care/integrative-medicine/herbs/dehydroepiandrosterone"
       }
     ]
   }
