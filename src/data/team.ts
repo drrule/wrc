@@ -1,7 +1,28 @@
-// Team page data, carried over word for word from the live /our-team/ page (crawled Dec 17, 2026).
-// Photos still load from the live WordPress uploads folder and must move before the domain switch.
-export const ABHRT_URL = 'https://worldlinkmedical.com/abhrt-certification/';
-export const TEAM = {
+/**
+ * Team content for /our-team/, carried over word for word from the live page (crawled Dec 17, 2026).
+ * The page renders whatever is here, word for word.
+ * Photos still load from the live WordPress uploads folder and must move before the domain switch.
+ */
+
+export type Person = {
+  name: string;
+  role: string;
+  credentials: string;
+  bio: string;
+  photo: string;
+  abhrt: boolean;
+};
+
+type Team = {
+  intro: string;
+  leaders: readonly Person[];
+  medical: readonly Person[];
+  support: readonly Person[];
+};
+
+export const ABHRT_URL = "https://worldlinkmedical.com/abhrt-certification/";
+
+export const TEAM: Team = {
   "intro": "Here, you can get to know our team of experts who are dedicated to guiding you on your path to wellness and rejuvenation. From experienced medical professionals to compassionate support staff, our team is united by a shared commitment to providing personalized care, fostering a comfortable environment, and helping you achieve your health goals. Get acquainted with the experts who will be by your side every step of the way.",
   "leaders": [
     {
@@ -169,4 +190,4 @@ export const TEAM = {
       "abhrt": false
     }
   ]
-} as const;
+};
