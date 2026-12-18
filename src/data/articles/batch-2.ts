@@ -959,7 +959,8 @@ export const ARTICLES_BATCH_2: Article[] = [
     "h1": "How to Switch TRT Clinics: A Step-by-Step Guide",
     "redirectsFrom": [
       "/transfer-trt-hrt-care/",
-      "/switch-trt-clinics-free-consultation/"
+      "/switch-trt-clinics-free-consultation/",
+      "/transcend-hrt-alternative/"
     ],
     "blocks": [
       {
