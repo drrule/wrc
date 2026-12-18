@@ -1,7 +1,7 @@
 /**
  * Article content, carried into the article template word for word.
  * Inline formatting in text: **bold** and [link text](/path/). Nothing else.
- * Batch 2 (Dec 18, 2026): the three approved rewrites from the keyword map, plus the corrected DHEA article and testosterone injections (FAQ page folded in) HCG with TRT, and switching TRT clinics.
+ * Batch 2 (Dec 18, 2026): the three approved rewrites from the keyword map, plus the corrected DHEA article and testosterone injections (FAQ page folded in) HCG with TRT, switching TRT clinics, and stopping TRT.
  */
 import type { Article } from "./types";
 
@@ -1105,6 +1105,158 @@ export const ARTICLES_BATCH_2: Article[] = [
       {
         "label": "Andrew K, Google review of Wittmer Rejuvenation Clinic",
         "href": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURoNDhQUUNREAE!2m1!1s0x0:0xeedd491c153a7bbf!3m1!1s2@1:CIHM0ogKEICAgIDh48PQCQ%7C%7C?hl=en"
+      }
+    ]
+  },
+  {
+    "slug": "what-happens-if-i-stop-trt",
+    "title": "What Happens If You Stop TRT? Symptoms, Recovery and Fertility",
+    "description": "What happens when you stop testosterone therapy: why levels drop, which symptoms can return, how long recovery may take, fertility, and how to stop safely.",
+    "h1": "What Happens If You Stop TRT?",
+    "redirectsFrom": [
+      "/coming-off-trt-recovery-fertility/"
+    ],
+    "blocks": [
+      {
+        "type": "p",
+        "text": "When you stop TRT, your testosterone drops, and your body has to restart its own production. That restart can take weeks to months, and if your levels were low before treatment, they will likely be low again. Many people find the symptoms they started TRT for come back."
+      },
+      {
+        "type": "p",
+        "text": "You can stop TRT, but don't stop on your own. Talk with your hormone specialist first, so there's a plan for your labs, your symptoms and, if it matters to you, your fertility."
+      },
+      {
+        "type": "h2",
+        "text": "Why levels drop when you stop"
+      },
+      {
+        "type": "p",
+        "text": "Your brain sends signals (LH and FSH) that tell the testes to make testosterone and sperm. While you're on TRT, the brain senses enough testosterone and turns those signals down. When you stop, the outside testosterone leaves your system before the brain turns its signals back up, so there is a gap. How long the gap lasts varies from person to person."
+      },
+      {
+        "type": "h2",
+        "text": "What you may notice"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Lower energy and more tiredness",
+          "Lower sex drive and erection changes",
+          "Mood changes, including low mood or irritability",
+          "Trouble concentrating",
+          "Gradual loss of some muscle and gain of some body fat"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "These usually reflect low testosterone returning. How strong they are depends on where your own levels settle."
+      },
+      {
+        "type": "h2",
+        "text": "How long recovery may take"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Factor",
+          "Effect on recovery"
+        ],
+        "rows": [
+          [
+            "Time on TRT",
+            "Longer use is linked to slower recovery."
+          ],
+          [
+            "Age",
+            "Recovery tends to be slower with age."
+          ],
+          [
+            "Levels before TRT",
+            "If they were low before, they are likely to settle low again."
+          ],
+          [
+            "Type of testosterone",
+            "Longer-acting forms can take longer to clear."
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "There's no single timeline. Some people recover in weeks, others take many months, and some never return to the levels they had before treatment."
+      },
+      {
+        "type": "h2",
+        "text": "Fertility after stopping"
+      },
+      {
+        "type": "p",
+        "text": "TRT can lower sperm counts, sometimes to zero. In a pooled analysis of 1,549 healthy men in testosterone contraception studies, sperm counts typically recovered to a fertile level in 67% within 6 months, 90% within 12 months and 100% within 24 months. Those men were young and healthy, so recovery may be slower for older men or men who used testosterone longer."
+      },
+      {
+        "type": "p",
+        "text": "In one clinic study of men who were infertile after testosterone use, older age and longer use both made recovery take longer, even with treatment. If you want children, tell your hormone specialist before you stop, since fertility planning may change how you come off."
+      },
+      {
+        "type": "h2",
+        "text": "How to stop safely"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Talk with your hormone specialist before you stop or change anything.",
+          "Plan labs to track testosterone, LH, FSH, estradiol and hematocrit as you come off.",
+          "If fertility matters, ask about a semen analysis and what options fit you.",
+          "Keep up sleep, training and nutrition, which support how you feel during the transition.",
+          "Tell your care team about any strong mood changes right away."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Some people come off with help from other prescription medicines, such as HCG or clomiphene. Whether those fit you, and how they're used, is a decision for your hormone specialist. Read more about [HCG with TRT](/hcg-trt-guide/)."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Once you start TRT, can you stop?",
+        "a": "Yes. But your levels will drop, symptoms may return, and recovery takes time. Plan it with your hormone specialist."
+      },
+      {
+        "q": "What happens if you stop TRT cold turkey?",
+        "a": "Testosterone falls before your body restarts its own production, so symptoms of low testosterone can return. A planned approach with lab checks is safer."
+      },
+      {
+        "q": "How long does it take to recover after stopping TRT?",
+        "a": "It varies. Some people recover in weeks and others take many months. Age, time on TRT and your levels before treatment all matter."
+      },
+      {
+        "q": "Will my fertility come back after stopping TRT?",
+        "a": "For most men it does, but it can take months to a year or more, and it is slower with age and longer use. If you want children, plan with your hormone specialist before stopping."
+      },
+      {
+        "q": "Will I lose muscle if I stop TRT?",
+        "a": "Some loss of muscle and gain of fat is common as testosterone falls. Training, protein and sleep help, but how much you keep varies."
+      }
+    ],
+    "cta": {
+      "heading": "Thinking about stopping or changing your plan?",
+      "text": "WRC’s hormone specialists look at your symptoms, labs and goals before any change. Take [the 90-second quiz](/#GetStarted) to see whether WRC is a fit."
+    },
+    "sources": [
+      {
+        "label": "Liu 2006, The Lancet",
+        "href": "https://pubmed.ncbi.nlm.nih.gov/16650651/"
+      },
+      {
+        "label": "Kohn 2017, Fertility and Sterility, sperm recovery after testosterone use",
+        "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5292276"
+      },
+      {
+        "label": "Strategies for Reversing Exogenous Testosterone-Induced Infertility, Cureus 2025",
+        "href": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12513088/"
+      },
+      {
+        "label": "Evaluation and Management of Testosterone Deficiency, AUA Guideline",
+        "href": "https://pubmed.ncbi.nlm.nih.gov/29601923/"
       }
     ]
   }
