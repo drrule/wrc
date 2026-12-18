@@ -1,7 +1,7 @@
 /**
  * Article content, carried into the article template word for word.
  * Inline formatting in text: **bold** and [link text](/path/). Nothing else.
- * Batch 2 (Dec 18, 2026): the three approved rewrites from the keyword map, plus the corrected DHEA article and testosterone injections (FAQ page folded in) and HCG with TRT.
+ * Batch 2 (Dec 18, 2026): the three approved rewrites from the keyword map, plus the corrected DHEA article and testosterone injections (FAQ page folded in) HCG with TRT, and switching TRT clinics.
  */
 import type { Article } from "./types";
 
@@ -949,6 +949,161 @@ export const ARTICLES_BATCH_2: Article[] = [
       {
         "label": "Evaluation and Management of Testosterone Deficiency, AUA Guideline",
         "href": "https://pubmed.ncbi.nlm.nih.gov/29601923/"
+      }
+    ]
+  },
+  {
+    "slug": "how-to-switch-trt-clinics",
+    "title": "How to Switch TRT Clinics Without a Gap in Treatment",
+    "description": "Thinking about switching TRT or HRT clinics? Signs it's time, what to look for, what to gather, and how a transfer works without a gap in your medication.",
+    "h1": "How to Switch TRT Clinics: A Step-by-Step Guide",
+    "redirectsFrom": [
+      "/transfer-trt-hrt-care/",
+      "/switch-trt-clinics-free-consultation/"
+    ],
+    "blocks": [
+      {
+        "type": "p",
+        "text": "You can switch TRT or HRT clinics at any time, and you don't have to start over. Gather your recent labs and your current protocol, choose a new clinic, and keep taking your medication as prescribed until the new clinic's first shipment arrives. That way there's no gap in treatment."
+      },
+      {
+        "type": "p",
+        "text": "Below: signs it's time to switch, what to look for in a new clinic, and how a transfer works step by step."
+      },
+      {
+        "type": "h2",
+        "text": "Signs it's time to switch"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Your symptoms haven't improved, and no one has adjusted your plan.",
+          "You're told your labs are \"normal for your age\" while you still feel off.",
+          "You can't reach a person when you have a question or a late refill.",
+          "Shipments run late and you end up counting doses.",
+          "Everyone seems to get the same plan, whatever their symptoms.",
+          "Labs, visits or support come with add-on fees you didn't expect.",
+          "You feel pushed toward products you didn't ask for."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For more on this, see [TRT clinic warning signs](/trt-clinic-warning-signs/)."
+      },
+      {
+        "type": "h2",
+        "text": "What patients tell us made them switch"
+      },
+      {
+        "type": "p",
+        "text": "“Wittmer replaced my prior clinic.  I made the switch because the prior clinic had a lack of attention to both symtomology and labwork.  Wittmer has paid critical attention to how the labwork correlates with any symptoms and has helped me find the right dosage balance for optimal health.” **Shawn Powell, Google review**"
+      },
+      {
+        "type": "p",
+        "text": "“Started trt with another clinic but found out really quickly that they were more concerned about pushing add-ons than ensuring all my health was being looked at.” **Andrew K, Google review**"
+      },
+      {
+        "type": "h2",
+        "text": "What to look for in a new clinic"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Look for",
+          "Why it matters"
+        ],
+        "rows": [
+          [
+            "Symptoms and labs read together",
+            "Numbers alone miss how you actually feel."
+          ],
+          [
+            "Ongoing lab monitoring",
+            "Your plan should be checked and adjusted over time."
+          ],
+          [
+            "People you can reach",
+            "Questions and refills shouldn't wait days."
+          ],
+          [
+            "One clear price",
+            "Know what medication, labs and follow-ups cost before you start."
+          ],
+          [
+            "Reliable shipping",
+            "You shouldn't have to ration doses."
+          ],
+          [
+            "Real, named reviews",
+            "Look for patterns in what patients say."
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "What to gather before you switch"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Your most recent labs, ideally drawn within the last 6 months at an accredited lab",
+          "Your current protocol: each medication, how much and how often",
+          "Your recent symptoms and any side effects",
+          "How much medication you have left, so the timing works"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How a transfer to WRC works"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "**Fill out the transfer form.** Share your current protocol and health history.",
+          "**Upload your labs.** If they were drawn within the last 6 months at an accredited lab, we can use them. If anything is missing, the extra testing is covered, since labs are included in every plan.",
+          "**Meet a hormone specialist.** You talk through your symptoms, goals and labs, then get a plan. If the plan changes your current protocol, your hormone specialist reviews the changes with you first.",
+          "**Get your medication.** Our goal is to have it to you within 14 days of receiving everything we need."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Keep following your current prescription until your new plan starts, and don't change it on your own. When you're ready, [start your transfer](/how-to-transfer-to-a-new-hormone-clinic/)."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can I switch TRT clinics in the middle of treatment?",
+        "a": "Yes. Keep taking your medication as prescribed, gather your labs and protocol, and time the switch so your new supply arrives before you run out."
+      },
+      {
+        "q": "Do I need new labs to switch clinics?",
+        "a": "Not always. WRC can use labs drawn within the last 6 months at an accredited lab. If anything is missing, the extra testing is covered."
+      },
+      {
+        "q": "Will my protocol change when I switch?",
+        "a": "Maybe. Your new hormone specialist reviews your symptoms and labs. If they suggest a change, they go over it with you first."
+      },
+      {
+        "q": "How long does it take to switch?",
+        "a": "WRC's goal is to have your medication to you within 14 days of receiving everything needed."
+      },
+      {
+        "q": "Can women transfer HRT care too?",
+        "a": "Yes. Women can transfer hormone care the same way, with the same steps."
+      }
+    ],
+    "cta": {
+      "heading": "Ready to switch?",
+      "text": "Bring your labs and your current protocol, and a WRC hormone specialist will take it from there. [Start your transfer](/how-to-transfer-to-a-new-hormone-clinic/) or take [the 90-second quiz](/#GetStarted)."
+    },
+    "sources": [
+      {
+        "label": "Shawn Powell, Google review of Wittmer Rejuvenation Clinic",
+        "href": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUMxdzhqWWpnRRAB!2m1!1s0x0:0xeedd491c153a7bbf!3m1!1s2@1:CIHM0ogKEICAgIC1w8jYjgE%7C%7C?hl=en"
+      },
+      {
+        "label": "Andrew K, Google review of Wittmer Rejuvenation Clinic",
+        "href": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURoNDhQUUNREAE!2m1!1s0x0:0xeedd491c153a7bbf!3m1!1s2@1:CIHM0ogKEICAgIDh48PQCQ%7C%7C?hl=en"
       }
     ]
   }
