@@ -1,7 +1,7 @@
 /**
  * Article content, carried into the article template word for word.
  * Inline formatting in text: **bold** and [link text](/path/). Nothing else.
- * Batch 2 (Dec 18, 2026): the three approved rewrites from the keyword map, plus the corrected DHEA article.
+ * Batch 2 (Dec 18, 2026): the three approved rewrites from the keyword map, plus the corrected DHEA article and testosterone injections (FAQ page folded in).
  */
 import type { Article } from "./types";
 
@@ -606,6 +606,180 @@ export const ARTICLES_BATCH_2: Article[] = [
       {
         "label": "Dehydroepiandrosterone, Memorial Sloan Kettering",
         "href": "https://mskcc.org/cancer-care/integrative-medicine/herbs/dehydroepiandrosterone"
+      }
+    ]
+  },
+  {
+    "slug": "testosterone-injections-everything-you-need-to-know",
+    "title": "Testosterone Injections: How They Work, Storage and Common Questions",
+    "description": "How testosterone injections work, under the skin vs into muscle, how to store your vial, how long it lasts, and what labs your hormone specialist checks.",
+    "h1": "Testosterone Injections: Everything You Need to Know",
+    "redirectsFrom": [
+      "/testosterone-injections-top-5-faqs/"
+    ],
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Testosterone injections are one way to treat low testosterone. Most use testosterone cypionate or enanthate, an oil-based medicine injected once or more each week, either into a muscle or just under the skin. Your hormone specialist sets the medicine, the amount and the schedule, then adjusts from your labs."
+      },
+      {
+        "type": "p",
+        "text": "Below are the questions patients ask most: how injections work, which method to use, how to store your vial, how long it lasts and when to get labs."
+      },
+      {
+        "type": "h2",
+        "text": "How testosterone injections work"
+      },
+      {
+        "type": "p",
+        "text": "Testosterone cypionate and enanthate are long-acting forms of testosterone in oil. After an injection, the medicine releases slowly into your blood, so levels rise, peak and then fall before the next dose. Injecting more often in smaller amounts keeps levels steadier. For timing details, see [when testosterone peaks after an injection](/when-does-testosterone-peak-after-injection/) and [cypionate vs enanthate](/testosterone-cypionate-vs-enanthate-comparison/)."
+      },
+      {
+        "type": "h2",
+        "text": "Under the skin or into the muscle"
+      },
+      {
+        "type": "table",
+        "head": [
+          "",
+          "Under the skin (subcutaneous)",
+          "Into the muscle (intramuscular)"
+        ],
+        "rows": [
+          [
+            "Where",
+            "Fatty tissue, often the belly or outer thigh",
+            "Muscle, such as the thigh, hip or shoulder"
+          ],
+          [
+            "Needle",
+            "Short, thin needle",
+            "Longer needle"
+          ],
+          [
+            "Self-injecting",
+            "Usually easier",
+            "Harder for some people"
+          ],
+          [
+            "Levels",
+            "Studies show levels similar to muscle injection at similar amounts",
+            "The long-standing standard method"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Many WRC testosterone protocols use injections under the skin. Your treatment plan says which method to use. Follow it, and ask if anything is unclear."
+      },
+      {
+        "type": "h2",
+        "text": "Safe injection basics"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Wash your hands and work on a clean surface.",
+          "Wipe the vial top and the injection site with an alcohol swab and let them dry.",
+          "Use a new needle and syringe every time. Never reuse them.",
+          "Rotate injection sites so the same spot is not used twice in a row.",
+          "Put used needles straight into a sharps container, not the trash.",
+          "Your first order includes supplies. If anything is missing, contact us."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Mild redness or soreness at the site is common. Contact your care team right away if redness spreads, the area swells or feels warm, or you get a fever, a cough or trouble breathing after an injection."
+      },
+      {
+        "type": "h2",
+        "text": "How to store your vial"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Keep it at room temperature, about 68 to 77°F (20 to 25°C).",
+          "Keep it in its box or a dark cabinet, away from light and heat.",
+          "Do not refrigerate or freeze it.",
+          "If you see crystals after the vial gets cold, warming and gently rolling it should dissolve them. If they don't dissolve, don't use it and contact us.",
+          "Check the expiration date on the vial and don't use it after that date."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How long a vial lasts"
+      },
+      {
+        "type": "p",
+        "text": "It depends on the vial size and your prescribed amount, so it is different for each patient. Your treatment plan has your supply details, and the care team can work it out with you."
+      },
+      {
+        "type": "h2",
+        "text": "Labs while on injections"
+      },
+      {
+        "type": "p",
+        "text": "Your hormone specialist uses labs to keep your treatment on track. Common checks include testosterone, estradiol, hematocrit (red blood cells) and PSA. Labs are usually drawn on injection day, before your next dose, unless your treatment plan says otherwise."
+      },
+      {
+        "type": "p",
+        "text": "How soon people notice changes varies. Some notice energy or mood changes within weeks, while others take longer. Your hormone specialist reviews your symptoms and labs together and adjusts as needed."
+      },
+      {
+        "type": "p",
+        "text": "WRC also treats women with testosterone, at much lower amounts set by the care team. See [hormone care for women](/hormone-clinic-for-women/)."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How often do you inject testosterone?",
+        "a": "Usually once or twice a week, but your hormone specialist sets your schedule. Follow your treatment plan and don't change it on your own."
+      },
+      {
+        "q": "Can you inject testosterone under the skin?",
+        "a": "Yes. Studies show injections under the skin give levels similar to muscle injections at similar amounts, and many WRC protocols use this method. Your treatment plan says which to use."
+      },
+      {
+        "q": "Does testosterone need to be refrigerated?",
+        "a": "No. Store the vial at room temperature, away from light and heat. Cold can cause crystals to form."
+      },
+      {
+        "q": "Does testosterone expire?",
+        "a": "Yes. The expiration date is printed on the vial. Don't use it after that date."
+      },
+      {
+        "q": "How long does a vial of testosterone last?",
+        "a": "It depends on the vial size and your prescribed amount. Your treatment plan has your supply details."
+      },
+      {
+        "q": "Can I reuse syringes?",
+        "a": "No. Use a new needle and syringe for every injection and put used ones in a sharps container."
+      }
+    ],
+    "cta": {
+      "heading": "Wondering if testosterone therapy fits you?",
+      "text": "WRC’s hormone specialists look at your symptoms and labs together, then set a plan and adjust it over time. Take [the 90-second quiz](/#GetStarted) to see whether WRC is a fit."
+    },
+    "sources": [
+      {
+        "label": "Depo-Testosterone storage and handling, Pfizer",
+        "href": "https://pfizermedicalinformation.com/depo-testosterone/storage-handling"
+      },
+      {
+        "label": "Testosterone injection, Cleveland Clinic",
+        "href": "https://my.clevelandclinic.org/health/drugs/18031-testosterone-injection"
+      },
+      {
+        "label": "Figueiredo 2022, Testosterone Therapy With Subcutaneous Injections, J Clin Endocrinol Metab",
+        "href": "https://pubmed.ncbi.nlm.nih.gov/34698352/"
+      },
+      {
+        "label": "Spratt 2017, Subcutaneous Injection of Testosterone, J Clin Endocrinol Metab",
+        "href": "https://pubmed.ncbi.nlm.nih.gov/28379417/"
+      },
+      {
+        "label": "Intramuscular cypionate vs subcutaneous enanthate in hypogonadal men, J Urol 2022",
+        "href": "https://pubmed.ncbi.nlm.nih.gov/34694927/"
       }
     ]
   }
