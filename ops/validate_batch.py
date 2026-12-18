@@ -15,7 +15,8 @@ for a in arts:
         if b.get("type") not in ("p", "h2", "ul", "table"):
             print("FAIL", a.get("slug"), "bad block", b.get("type")); bad += 1
     txt = json.dumps(a, ensure_ascii=False)
-    body = json.dumps({k: v for k, v in a.items() if k != "sources"}, ensure_ascii=False)
+    body = json.dumps({k: v for k, v in a.items() if k not in ("sources", "slug", "redirectsFrom")}, ensure_ascii=False)
+    body = re.sub(r"\]\(/[^)]*\)", "]", body)  # internal link paths can contain old slugs
     for pat, name in [("!", "exclamation"), ("\u2014", "em dash"), (r"(?i)\bphysicians?\b", "physician"), (r"(?i)\bdoctors?\b", "doctor"), (r"(?i)\b\d+(\.\d+)?\s?(mg|mcg|iu|units)\b", "dose")]:
         if re.search(pat, body):
             print("FAIL", a["slug"], name); bad += 1
