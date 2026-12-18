@@ -53,6 +53,9 @@ Articles are data. Template, renderer, routing, canonical, sitemap, Article + FA
 5. Accessibility: `npm i --prefix /tmp/axe axe-core && pip install playwright --break-system-packages && python3 -m playwright install chromium` once (if the browser download is blocked, skip this check and say so in the Tracker row), then `python3 ops/axe_one.py <full preview URL>` must print `axe []` and `page scrolls sideways False` for mobile and desktop.
 6. If any check fails and you can't fix it in this run, revert your commit with a new `git revert` commit and push, so the preview stays clean. Log it as "Blocked".
 
+## Type-check before every push of code (not just data)
+- Once per run: `npm install --ignore-scripts --no-audit --no-fund` in the site clone (don't commit package-lock.json; the project uses bun.lock), then `node_modules/.bin/tsc --noEmit -p .` must print nothing. AI Studio's build runs with strict TypeScript (e.g. TS4111: index-signature properties need bracket access).
+
 ## When AI Studio builds something
 - Push data files first, then check More → Git shows "In sync" with your commit SHA before asking AI Studio to build. If you ask before it pulls, it builds empty shells and the branches diverge.
 - If the Git panel shows "Diverged", never Force push. Choose New branch, put the real content on that branch, merge it into main, then switch the panel back to main.
