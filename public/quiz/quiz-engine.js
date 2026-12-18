@@ -4,14 +4,14 @@
   var GHL_WEBHOOK_URL = '/api/pilot-lead';
 
   var DESTINATIONS = {
-    male_new:       'https://offers.wittmerrejuvenationclinic.com/male-new-patient-intake-wrc',
-    female_new:     'https://offers.wittmerrejuvenationclinic.com/female-new-patient-intake-wrc',
-    transfer:       'https://links.wittmerrejuvenationclinic.com/fast-track-step-2',
-    wellness:        '/wellness-consult/',
-    wellness_male:   '/wellness-consult-for-men',
-    wellness_female: '/wellness-consult-women/',
-    male_faq:       'https://offers.wittmerrejuvenationclinic.com/wrc-new-patient-faqs',
-    female_faq:     'https://offers.wittmerrejuvenationclinic.com/womens-wrc-new-patient-faqs'
+    male_new:       '/pilot-thank-you/',
+    female_new:     '/pilot-thank-you/',
+    transfer:       '/pilot-thank-you/',
+    wellness:        '/pilot-thank-you/',
+    wellness_male:   '/pilot-thank-you/',
+    wellness_female: '/pilot-thank-you/',
+    male_faq:       '/pilot-thank-you/',
+    female_faq:     '/pilot-thank-you/'
   };
 
   function getABVariant() {
@@ -153,27 +153,27 @@
         attr: "Brian Wupper"
       },
       safety: {
-        answer: "Every protocol is guided by our hormone specialists with bloodwork monitoring 2-3x per year. We track your levels and adjust based on your labs and how you actually feel. This isn't guesswork \u2014 it's precision medicine with real oversight.",
+        answer: "Every protocol is guided by our hormone specialists with bloodwork monitoring 2-3x per year. We track your levels and adjust based on your labs and how you actually feel. This isn't guesswork. It's precision medicine with real oversight.",
         quote: "I learned way more about how I am internally than I ever did going to the Dr. I was very pleased on how thorough the explanation was of each and every line item on my Labs.",
         attr: "Andrew Searcy"
       },
       legitimacy: {
-        answer: "We have 836+ Google reviews with a 96.5% five-star rating \u2014 real patients, real names. We're a licensed medical practice operating in all 50 states with board-certified providers. You can verify us, read our reviews, and talk to our team before committing to anything.",
+        answer: "We have 836+ Google reviews with a 96.5% five-star rating. Real patients, real names. We're a licensed medical practice operating in all 50 states with board-certified providers. You can verify us, read our reviews, and talk to our team before committing to anything.",
         quote: "Wittmer Rejuvenation Clinic is friendly, down to earth, and super knowledgeable about TRT. They have provided me with expert guidance, and also confidence, in what was for me a really major and somewhat scary health decision.",
         attr: "ReflectionsOTL"
       },
       telemedicine: {
-        answer: "We've treated thousands of patients nationwide via telemedicine. You'll get more one-on-one time with our hormone specialists than most in-person clinics offer \u2014 and our team is always a text away between appointments. Your labs are done locally at Quest, and medications ship to your door.",
+        answer: "We've treated thousands of patients nationwide via telemedicine. You'll get more one-on-one time with our hormone specialists than most in-person clinics offer, and our team is always a text away between appointments. Your labs are done locally at Quest, and medications ship to your door.",
         quote: "Very helpful and attentive to all the questions I ask via text messaging. It feels like they are looking after you.",
         attr: "James K"
       },
       commitment: {
-        answer: "No contracts. You can pause or cancel anytime. Most patients stay because they feel better \u2014 not because they're locked in. We earn your loyalty every month with results and responsiveness.",
+        answer: "No contracts. You can pause or cancel anytime. Most patients stay because they feel better, not because they're locked in. We earn your loyalty every month with results and responsiveness.",
         quote: "They help work with you to optimize for your needs. I'm about 10 weeks in and we're still working on locking in dosages but regardless I feel so much better.",
         attr: "Joe Crawford"
       },
       unsure_need: {
-        answer: "We treat symptoms, not just numbers. If you're experiencing fatigue, low libido, brain fog, or slow recovery \u2014 even with \"normal\" labs \u2014 we'll work with you to find answers. The first step is bloodwork, and there's zero obligation after that.",
+        answer: "We treat symptoms, not just numbers. If you're experiencing fatigue, low libido, brain fog, or slow recovery, even with \"normal\" labs, we'll work with you to find answers. The first step is bloodwork, and there's zero obligation after that.",
         quote: "I had been having low T symptoms and felt ignored by my PCP. I was recommended Wittmer through a co-worker. And the results have been great.",
         attr: "Brian Wupper"
       }
@@ -185,12 +185,12 @@
         attr: "Natalya MacMorran"
       },
       safety: {
-        answer: "This is one of the most common concerns we hear. The research on bioidentical hormone therapy has evolved significantly. During your consultation, your provider will review your health history and discuss the latest evidence so you can make an informed decision \u2014 never a rushed one.",
+        answer: "This is one of the most common concerns we hear. The research on bioidentical hormone therapy has evolved significantly. During your consultation, your provider will review your health history and discuss the latest evidence so you can make an informed decision, never a rushed one.",
         quote: "The team of providers take time to listen to my symptoms and concerns. They do a great job of explaining why each hormone imbalance is causing symptoms and how the prescribed treatment will help.",
         attr: "Charlene Allen"
       },
       legitimacy: {
-        answer: "We have 836+ Google reviews with a 96.5% five-star rating \u2014 real patients, real names. Unlike many clinics, we specialize in women's hormone optimization and our providers actually listen. Nearly half our patients are women.",
+        answer: "We have 836+ Google reviews with a 96.5% five-star rating. Real patients, real names. Unlike many clinics, we specialize in women's hormone optimization and our providers actually listen. Nearly half our patients are women.",
         quote: "In the short time that I have been under the watchful care of the Wittmer Rejuvenation Clinic my symptoms of perimenopause have been disappearing. They are specialists in hormones and that is what I have needed.",
         attr: "Monica Fuentes"
       },
@@ -200,12 +200,12 @@
         attr: "Tracy Pohlkamp"
       },
       commitment: {
-        answer: "No contracts. You can pause or cancel anytime. Most patients stay because they feel better \u2014 not because they're locked in. We want to earn your trust, not trap you.",
+        answer: "No contracts. You can pause or cancel anytime. Most patients stay because they feel better, not because they're locked in. We want to earn your trust, not trap you.",
         quote: "I've had such a positive experience with this company. The information they provide is straightforward, helpful, and easy to understand, which made the whole process much smoother.",
         attr: "Cami Byers"
       },
       unsure_need: {
-        answer: "We hear this constantly. Many women come to us after being dismissed by their OB or primary care doctor who said everything was \"normal.\" We treat symptoms, not just numbers. The first step is bloodwork \u2014 zero obligation after that.",
+        answer: "We hear this constantly. Many women come to us after being dismissed by their OB or primary care doctor who said everything was \"normal.\" We treat symptoms, not just numbers. The first step is bloodwork. Zero obligation after that.",
         quote: "They listen to me when I explain my symptoms instead of just going off bloodwork. I'm a 50+ yo female. I recommend them to everyone I know who are having hormone imbalances.",
         attr: "Tim"
       }
@@ -222,9 +222,9 @@
       var a = answers[key];
       container.innerHTML =
         '<div class="concern-answer"><p>' + a.answer + '</p></div>' +
-        '<div class="concern-quote"><p>\u201C' + a.quote + '\u201D</p><span class="cq-attr">\u2014 ' + a.attr + '</span></div>' +
+        '<div class="concern-quote"><p>\u201C' + a.quote + '\u201D,</p><span class="cq-attr">' + a.attr + '</span></div>' +
         '<div class="concern-ctas">' +
-          '<button class="concern-cta-ready" data-concern="' + key + '">That helps \u2014 I\'m ready to start \u2192</button>' +
+          '<button class="concern-cta-ready" data-concern="' + key + '">That helps. I\'m ready to start \u2192</button>' +
           '<button class="concern-cta-talk" data-concern="' + key + '">I\'d rather talk to someone first</button>' +
         '</div>';
       container.dataset.populated = 'true';
@@ -243,7 +243,7 @@
       btn.onclick = function() {
         data.concern = this.dataset.concern;
         data.wantsCall = true;
-        debugEntry('Wants to talk \u2014 routing to contact form first', { concern: data.concern }, '#d4a84b');
+        debugEntry('Wants to talk, routing to contact form first', { concern: data.concern }, '#d4a84b');
         goTo('slide-6');
       };
     });
@@ -439,14 +439,14 @@
     if (data.wantsCall) {
       eyebrow.textContent = "Let's get you some answers";
       headline.textContent = "Where should we send your info?";
-      subtext.textContent = "On the next page, we'll walk you through answers to your questions \u2014 including pricing, what to expect, and the option to book a call with our team when you're ready.";
+      subtext.textContent = "On the next page, we'll walk you through answers to your questions, including pricing, what to expect, and the option to book a call with our team when you're ready.";
       pricingBox.style.display = 'none';
       submitBtn.innerHTML = 'Get My Answers \u2192';
       submitLoadingLabel = 'Getting your answers...';
     } else if (data.situation === 'new') {
       eyebrow.textContent = "You're almost there";
       headline.textContent = "Let's get you to the next step.";
-      subtext.textContent = "Enter your info below so we can match you with a provider. On the next page, you'll be able to order your labs \u2014 results are typically back in 3-5 days. When those results are in, our team will get you scheduled with a hormone specialist to go over the results, talk about your symptoms, and answer any questions.";
+      subtext.textContent = "Enter your info below so we can match you with a provider. On the next page, you'll be able to order your labs. Results are typically back in 3-5 days. When those results are in, our team will get you scheduled with a hormone specialist to go over the results, talk about your symptoms, and answer any questions.";
       pricingBox.style.display = 'block';
       if (data.gender === 'female') {
         pricingText.innerHTML = '<strong>What to expect:</strong> $137.97\u2013$163.97/month (all-inclusive) + a one-time $297 startup for labs and your first consultation. No hidden fees. HSA/FSA accepted.';
@@ -469,7 +469,7 @@
     } else if (data.situation === 'exploring') {
       eyebrow.textContent = "No pressure";
       headline.textContent = "Want us to put together some info for you?";
-      subtext.textContent = "We'll send you a personalized overview based on your answers \u2014 including pricing, what to expect, and answers to your questions.";
+      subtext.textContent = "We'll send you a personalized overview based on your answers, including pricing, what to expect, and answers to your questions.";
       pricingBox.style.display = 'none';
       submitBtn.innerHTML = 'See My Results \u2192';
       submitLoadingLabel = 'Preparing your results...';
@@ -552,17 +552,17 @@
         { value: 'months', icon: '&#128197;', title: 'A few months' },
         { value: '6mo_1yr', icon: '&#128197;', title: '6 months to a year' },
         { value: '1yr_plus', icon: '&#128197;', title: 'Over a year' },
-        { value: 'years', icon: '&#128197;', title: "Years \u2014 I've put this off too long" }
+        { value: 'years', icon: '&#128197;', title: "Years. I've put this off too long" }
       ]);
     } else if (data.situation === 'transfer') {
       eyebrow.textContent = 'Urgency';
       headline.textContent = "How's your current medication supply?";
-      subtext.textContent = "This helps us prioritize your transfer \u2014 we won't let you go without care.";
+      subtext.textContent = "This helps us prioritize your transfer. We won't let you go without care.";
       opts.innerHTML = buildDurationOptions([
         { value: 'out', icon: '&#128680;', title: "I'm already out of medication" },
         { value: 'under_2wk', icon: '&#9888;&#65039;', title: 'Less than 2 weeks left' },
         { value: '2_4wk', icon: '&#128197;', title: '2-4 weeks of supply' },
-        { value: '1mo_plus', icon: '&#9989;', title: 'More than a month \u2014 I have time' }
+        { value: '1mo_plus', icon: '&#9989;', title: 'More than a month. I have time' }
       ]);
     } else if (data.situation === 'self-managing') {
       eyebrow.textContent = 'Your health';
@@ -692,14 +692,8 @@
       tbtn.textContent = 'Redirecting...';
       fireTransferWebhook(fn, ln, em);
 
-      var params = new URLSearchParams();
-      params.set('first_name', fn);
-      params.set('last_name', ln);
-      params.set('email', em);
-      wrcAppendTracking(params);
-
       setTimeout(function() {
-        var transferUrl = DESTINATIONS.transfer + '?' + params.toString();
+        var transferUrl = DESTINATIONS.transfer;
         debugEntry('REDIRECT (transfer)', transferUrl, '#7c3aed');
         window.location.href = transferUrl;
       }, 500);
@@ -846,7 +840,7 @@
     clearPartialData();
 
     if (data.wantsCall) {
-      var faqUrl = wrcAppendToUrl(data.gender === 'female' ? DESTINATIONS.female_faq : DESTINATIONS.male_faq);
+      var faqUrl = data.gender === 'female' ? DESTINATIONS.female_faq : DESTINATIONS.male_faq;
       debugEntry('REDIRECT (wants call)', faqUrl, '#7c3aed');
       dlPush('quiz_exit_wants_call', { quiz_concern: data.concern });
       setTimeout(function() { window.location.href = faqUrl; }, 500);
@@ -857,14 +851,8 @@
     // wellness landing page. That page has checkout, 11 FAQs, pricing and the
     // disqualifier, so an interstitial results page only added a step.
     if (data.situation === 'self-managing') {
-      var wParams = new URLSearchParams();
-      wParams.set('first_name', data.firstName);
-      wParams.set('last_name', data.lastName);
-      wParams.set('email', data.email);
-      if (data.phone) wParams.set('phone', data.phone);
-      wrcAppendTracking(wParams);
       setTimeout(function() {
-        var wUrl = (DESTINATIONS[getRecommendedPath()] || DESTINATIONS.wellness) + '?' + wParams.toString();
+        var wUrl = DESTINATIONS[getRecommendedPath()] || DESTINATIONS.wellness;
         debugEntry('REDIRECT (wellness)', wUrl, '#7c3aed');
         window.location.href = wUrl;
       }, 500);
@@ -872,19 +860,8 @@
     }
 
     if (data.situation === 'new') {
-      var params = new URLSearchParams();
-      params.set('first_name', data.firstName);
-      params.set('last_name', data.lastName);
-      params.set('email', data.email);
-      if (data.phone) params.set('phone', data.phone);
-      wrcAppendTracking(params);
       setTimeout(function() {
-        var redirectUrl;
-        if (data.gender === 'female') {
-          redirectUrl = 'https://offers.wittmerrejuvenationclinic.com/new-patient-initial-consult-w?' + params.toString();
-        } else {
-          redirectUrl = 'https://offers.wittmerrejuvenationclinic.com/new-patient-initial-consult-m?' + params.toString();
-        }
+        var redirectUrl = data.gender === 'female' ? DESTINATIONS.female_new : DESTINATIONS.male_new;
         debugEntry('REDIRECT (new patient)', redirectUrl, '#7c3aed');
         window.location.href = redirectUrl;
       }, 500);
@@ -932,34 +909,34 @@
     var container = document.getElementById('resultContent');
     var path = getRecommendedPath();
     var name = data.firstName;
-    var url = wrcAppendToUrl(getDestinationURL());
+    var url = getDestinationURL();
     var results = {
       male_new: {
         badge: '&#10003; Your Personalized Path',
         title: name + ", you're a great fit for managed TRT.",
-        description: "Based on your symptoms and timeline, you're exactly the type of patient we help every day. Our team will build a protocol around your labs, your goals, and how you actually feel \u2014 not just a number on a page.",
-        features: ['$117.97/month all-inclusive \u2014 plus a one-time $297 startup for labs and your first consult', 'Bloodwork every 6 months to dial in your protocol', 'Direct text access to your care team for questions anytime', 'Medications shipped to your door nationwide'],
+        description: "Based on your symptoms and timeline, you're exactly the type of patient we help every day. Our team will build a protocol around your labs, your goals, and how you actually feel, not just a number on a page.",
+        features: ['$117.97/month all-inclusive, plus a one-time $297 startup for labs and your first consult', 'Bloodwork every 6 months to dial in your protocol', 'Direct text access to your care team for questions anytime', 'Medications shipped to your door nationwide'],
         cta: 'Start Your Application \u2192'
       },
       female_new: {
         badge: '&#10003; Your Personalized Path',
-        title: name + ', we hear you \u2014 and we can help.',
+        title: name + ', we hear you, and we can help.',
         description: 'Too many women are told their symptoms are "just part of aging." They\'re not. Our team specializes in women\'s hormone optimization and will actually listen to what you\'re experiencing.',
-        features: ['Perimenopause from $137.97/month, menopause from $163.97/month \u2014 plus a one-time $297 startup for labs and your first consult', 'Providers who specialize in female hormone balance', 'Bloodwork monitoring and protocol adjustments based on how you feel', 'Direct text access to your care team anytime'],
+        features: ['Perimenopause from $137.97/month, menopause from $163.97/month, plus a one-time $297 startup for labs and your first consult', 'Providers who specialize in female hormone balance', 'Bloodwork monitoring and protocol adjustments based on how you feel', 'Direct text access to your care team anytime'],
         cta: 'Start Your Application \u2192'
       },
       transfer: {
         badge: '&#9889; Fast-Track Transfer',
         title: name + ", we'll make sure you don't miss a beat.",
         description: "Switching clinics shouldn't mean gaps in your care. Our fast-track process gets you set up in 7-14 days, and if you have recent labs we can move even faster. No new consult fee. No bloodwork fee.",
-        features: ['No consult fee and no bloodwork fee for transfer patients', 'We accept recent labs (within 6 months) \u2014 if yours are older, we cover the cost', 'Your new care team will text you back \u2014 reliably', 'Transparent monthly pricing: $117.97 (men) or $137.97-$163.97 (women)'],
+        features: ['No consult fee and no bloodwork fee for transfer patients', 'We accept recent labs (within 6 months). If yours are older, we cover the cost', 'Your new care team will text you back, reliably', 'Transparent monthly pricing: $117.97 (men) or $137.97-$163.97 (women)'],
         cta: 'Start My Transfer \u2192'
       },
       male_faq: {
         badge: '&#128214; Your Next Step',
         title: name + ', we put together some answers for you.',
         description: "No pressure. Explore what TRT actually looks like, what it costs, and how to know if it's right for you. When you're ready, we're here.",
-        features: ["Transparent pricing \u2014 know exactly what you'd pay before you commit", 'Real patient stories from men who felt the same way you do now', 'What the process looks like from bloodwork to first shipment', 'Direct answers to the most common concerns about TRT'],
+        features: ["Transparent pricing: know exactly what you'd pay before you commit", 'Real patient stories from men who felt the same way you do now', 'What the process looks like from bloodwork to first shipment', 'Direct answers to the most common concerns about TRT'],
         cta: 'Read Our FAQs \u2192',
         showReadyNow: true
       },
@@ -967,7 +944,7 @@
         badge: '&#128214; Your Next Step',
         title: name + ', we put together some answers for you.',
         description: "No pressure. Learn what women's HRT looks like at our clinic, what it costs, and how we approach care differently from what you may have experienced before.",
-        features: ["Transparent pricing \u2014 know exactly what you'd pay before you commit", 'Real patient stories from women who finally felt heard', 'What the process looks like from bloodwork to your first protocol', 'Direct answers to the most common concerns about HRT'],
+        features: ["Transparent pricing: know exactly what you'd pay before you commit", 'Real patient stories from women who finally felt heard', 'What the process looks like from bloodwork to your first protocol', 'Direct answers to the most common concerns about HRT'],
         cta: 'Read Our FAQs \u2192',
         showReadyNow: true
       }
@@ -976,8 +953,8 @@
     var r = results[path] || results[data.gender === 'female' ? 'female_faq' : 'male_faq'];
     var ctaHTML = '<a href="' + url + '" class="btn-cta">' + r.cta + '</a>';
     if (r.showReadyNow) {
-      var readyURL = wrcAppendToUrl(getReadyNowURL());
-      ctaHTML = '<a href="' + readyURL + '" class="btn-cta">I\'m Ready \u2014 Start My Application \u2192</a><a href="' + url + '" class="btn-cta-secondary">I need more info first \u2192</a>';
+      var readyURL = getReadyNowURL();
+      ctaHTML = '<a href="' + readyURL + '" class="btn-cta">I\'m Ready: Start My Application \u2192</a><a href="' + url + '" class="btn-cta-secondary">I need more info first \u2192</a>';
     }
 
     container.innerHTML = '<div class="result-badge">' + r.badge + '</div>' +
@@ -995,25 +972,25 @@
   var TAYA_FAQS = {
     male: {
       cost: { q: 'How much does treatment cost?', a: '$117.97/month covers your testosterone, labs (2-3x/year), consultations, syringes, and shipping. There\'s a one-time $297 startup fee for your initial bloodwork and first consultation. No surprise fees after that.' },
-      safety: { q: 'Is testosterone therapy safe?', a: "Every protocol is guided by our hormone specialists with bloodwork monitoring 2-3x per year. We track your levels and adjust based on your labs and how you actually feel. This isn't guesswork \u2014 it's precision medicine." },
-      legitimacy: { q: 'How do I know WRC is a real, legitimate clinic?', a: "We have 836+ Google reviews with a 96.5% five-star rating \u2014 real patients, real names. We're a licensed medical practice operating in all 50 states with board-certified providers." },
-      telemedicine: { q: 'Is telemedicine really as effective as in-person?', a: "Yes. We've treated thousands of patients nationwide via telemedicine. You'll get more one-on-one time with our hormone specialists than most in-person clinics offer \u2014 and our team is always a text away between appointments." },
-      commitment: { q: 'Is this a lifetime commitment?', a: "No contracts. You can pause or cancel anytime. Most patients stay because they feel better \u2014 not because they're locked in." },
-      unsure_need: { q: 'What if my labs come back "normal" but I still feel off?', a: "We treat symptoms, not just numbers. If you're experiencing fatigue, low libido, brain fog, or slow recovery \u2014 even with \"normal\" labs \u2014 we'll work with you to find answers." },
+      safety: { q: 'Is testosterone therapy safe?', a: "Every protocol is guided by our hormone specialists with bloodwork monitoring 2-3x per year. We track your levels and adjust based on your labs and how you actually feel. This isn't guesswork. It's precision medicine." },
+      legitimacy: { q: 'How do I know WRC is a real, legitimate clinic?', a: "We have 836+ Google reviews with a 96.5% five-star rating. Real patients, real names. We're a licensed medical practice operating in all 50 states with board-certified providers." },
+      telemedicine: { q: 'Is telemedicine really as effective as in-person?', a: "Yes. We've treated thousands of patients nationwide via telemedicine. You'll get more one-on-one time with our hormone specialists than most in-person clinics offer, and our team is always a text away between appointments." },
+      commitment: { q: 'Is this a lifetime commitment?', a: "No contracts. You can pause or cancel anytime. Most patients stay because they feel better, not because they're locked in." },
+      unsure_need: { q: 'What if my labs come back "normal" but I still feel off?', a: "We treat symptoms, not just numbers. If you're experiencing fatigue, low libido, brain fog, or slow recovery, even with \"normal\" labs, we'll work with you to find answers." },
       labs: { q: 'Can I use recent bloodwork from another provider?', a: 'Sometimes. Labs must be from an accredited lab within the last 60 days. In most cases, outside labs aren\'t comprehensive enough, so we may need additional panels, which we will cover at our cost.' },
       timeline: { q: 'How long until I get my results?', a: 'Typically 7-14 days. Once your lab results are finalized, one of our staff will contact you with a scheduling link to book your consultation.' },
-      insurance: { q: 'Do you accept health insurance or HSA/FSA cards?', a: 'We accept HSA/FSA cards as a form of payment. Our clinic does not submit medical forms to insurance companies. Our all-inclusive pricing often works out to less than a copay + deductible at a traditional provider.' }
+      insurance: { q: 'Can I use an HSA or FSA card?', a: 'We accept HSA/FSA cards as a form of payment. Our all-inclusive pricing means no surprise bills.' }
     },
     female: {
       cost: { q: 'How much does treatment cost?', a: 'Most women start around $137-$165/month depending on your labs and symptoms. This includes your medications, follow-up labs (2-3x/year), and consultations. There\'s a one-time $297 startup fee for your initial bloodwork and first consultation. No surprise fees after that.' },
       safety: { q: 'Is hormone replacement therapy safe? What about cancer risk?', a: "This is one of the most common concerns we hear. The research on bioidentical hormone therapy has evolved significantly. During your consultation, your provider will review your health history and discuss the latest evidence so you can make an informed decision." },
-      legitimacy: { q: 'How do I know WRC is a real, legitimate clinic?', a: "We have 836+ Google reviews with a 96.5% five-star rating \u2014 real patients, real names. Unlike many clinics, we specialize in women's hormone optimization and our providers actually listen." },
+      legitimacy: { q: 'How do I know WRC is a real, legitimate clinic?', a: "We have 836+ Google reviews with a 96.5% five-star rating. Real patients, real names. Unlike many clinics, we specialize in women's hormone optimization and our providers actually listen." },
       telemedicine: { q: 'Is telemedicine really as effective as in-person care?', a: "Yes. We've treated thousands of women nationwide via telemedicine. You'll get more one-on-one time with our providers than most in-person clinics offer." },
-      commitment: { q: 'Is this a lifetime commitment?', a: "No contracts. You can pause or cancel anytime. Most patients stay because they feel better \u2014 not because they're locked in." },
+      commitment: { q: 'Is this a lifetime commitment?', a: "No contracts. You can pause or cancel anytime. Most patients stay because they feel better, not because they're locked in." },
       unsure_need: { q: 'What if my doctor says my labs are "normal" but I still feel terrible?', a: "We hear this constantly. Many women come to us after being dismissed by their OB or primary care doctor. We treat symptoms, not just numbers." },
       testosterone: { q: 'Do you prescribe testosterone for women?', a: "Yes. Many clinics won't, but testosterone plays an important role in women's energy, libido, mood, and muscle maintenance. We'll review your labs and symptoms to determine if it's right for you." },
       periods: { q: 'What if I\'m still having periods? Can you still help?', a: "Absolutely. Many providers turn women away if they're still cycling, even if they're experiencing perimenopause symptoms. We don't. If you're having symptoms, we'll look at the full picture." },
-      insurance: { q: 'Do you accept health insurance or HSA/FSA cards?', a: 'We accept HSA/FSA cards as a form of payment. Our clinic does not submit medical forms to insurance companies. Our all-inclusive pricing means no surprise bills.' }
+      insurance: { q: 'Can I use an HSA or FSA card?', a: 'We accept HSA/FSA cards as a form of payment. Our all-inclusive pricing means no surprise bills.' }
     }
   };
 
@@ -1066,7 +1043,7 @@
       var badge = (isFirst && concern !== 'no_concerns') ? '<span class="taya-badge">Your question</span>' : '';
       accordionHTML += '<div class="taya-item' + highlightClass + '" onclick="this.classList.toggle(\'open\')"><div class="taya-q"><span>' + faq.q + badge + '</span><span class="taya-chevron">&#9660;</span></div><div class="taya-a"><p>' + faq.a + '</p></div></div>';
     });
-    var quoteHTML = quote ? '<div class="taya-patient-quote"><p>\u201C' + quote.text + '\u201D</p><span class="quote-attr">\u2014 ' + quote.name + '</span></div>' : '';
+    var quoteHTML = quote ? '<div class="taya-patient-quote"><p>\u201C' + quote.text + '\u201D,</p><span class="quote-attr">' + quote.name + '</span></div>' : '';
     return urgencyHTML + quoteHTML + '<div class="taya-section"><div class="taya-section-label">&#128172; Answers to your questions</div>' + accordionHTML + '</div>';
   }
 
