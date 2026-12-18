@@ -87,7 +87,7 @@ st, hd, b = get('/robots.txt')
 chk('robots', 'robots.txt 200, allows crawl, lists sitemap', st == 200 and not re.search(r'Disallow:\s*/\s*$', b, re.M) and 'Sitemap:' in b, b.strip()[:120])
 st, hd, b = get('/sitemap.xml')
 locs = re.findall(r'<loc>(.*?)</loc>', b)
-EXTRA=['/mens-testosterone-clinic/','/patient-portal/','/our-team/']  # pages added in the full build
+EXTRA=['/mens-testosterone-clinic/','/patient-portal/','/our-team/','/testimonials/','/about-us/','/how-to-transfer-to-a-new-hormone-clinic/','/privacy-policy/','/terms-and-conditions/','/articles/']  # pages added in the full build
 import glob as _g, re as _re
 EXTRA += sorted({'/'+m+'/' for f in _g.glob(os.environ.get('SITE_REPO','/home/claude/wittmer-hormone-pilo')+'/src/data/articles/batch-*.ts') for m in _re.findall(r'"?slug"?:\s*"([^"]+)"', open(f).read())})  # articles from the repo data
 chk('sitemap', 'lists exactly the built pages', sorted(locs) == sorted([LIVE + p for p in EXP] + [LIVE + p for p in EXTRA]), locs)
