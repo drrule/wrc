@@ -1,7 +1,7 @@
 /**
  * Article content, carried into the article template word for word.
  * Inline formatting in text: **bold** and [link text](/path/). Nothing else.
- * Batch 2 (Dec 18, 2026): the three approved rewrites from the keyword map, plus the corrected DHEA article and testosterone injections (FAQ page folded in).
+ * Batch 2 (Dec 18, 2026): the three approved rewrites from the keyword map, plus the corrected DHEA article and testosterone injections (FAQ page folded in) and HCG with TRT.
  */
 import type { Article } from "./types";
 
@@ -780,6 +780,175 @@ export const ARTICLES_BATCH_2: Article[] = [
       {
         "label": "Intramuscular cypionate vs subcutaneous enanthate in hypogonadal men, J Urol 2022",
         "href": "https://pubmed.ncbi.nlm.nih.gov/34694927/"
+      }
+    ]
+  },
+  {
+    "slug": "hcg-trt-guide",
+    "title": "HCG With TRT: What It Does, Approval Status and Risks",
+    "description": "Why some men on TRT add HCG: testicular size and sperm production. What the research shows, how HCG is approved, side effects, and what to ask.",
+    "h1": "HCG With TRT: What It Does and What to Know",
+    "redirectsFrom": [
+      "/is-hcg-a-peptide/",
+      "/bold-battle-against-testicular-atrophy-the-hcg-game-plan/",
+      "/hcg-trt-california/"
+    ],
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Testosterone therapy tells your body to slow its own testosterone and sperm production. That can shrink the testicles and lower fertility. HCG acts like your own signal to the testes, so some men on TRT take it to help keep testicular size and sperm production."
+      },
+      {
+        "type": "p",
+        "text": "Using HCG alongside TRT is an off-label use. It isn't right for everyone, and it carries its own side effects. If you're on TRT, or thinking about it, and fertility matters to you, talk with your hormone specialist before you start."
+      },
+      {
+        "type": "h2",
+        "text": "Why TRT affects the testicles and fertility"
+      },
+      {
+        "type": "p",
+        "text": "Your brain sends a hormone called LH (luteinizing hormone) that tells the testes to make testosterone. When testosterone comes from outside the body, the brain senses it and sends less LH. Testosterone made inside the testes drops sharply, and sperm production depends on it."
+      },
+      {
+        "type": "p",
+        "text": "In one study of healthy men given testosterone, LH fell to about 5% of baseline and testosterone inside the testes fell by 94%. That is why TRT can shrink the testicles and lower sperm counts, sometimes to zero."
+      },
+      {
+        "type": "h2",
+        "text": "What HCG is"
+      },
+      {
+        "type": "p",
+        "text": "HCG (human chorionic gonadotropin) is a hormone best known from pregnancy. It is a glycoprotein made of two parts, an alpha and a beta subunit, so it is larger and more complex than a simple peptide. In men, it acts on the same receptor as LH, which tells the testes to keep making testosterone."
+      },
+      {
+        "type": "h2",
+        "text": "What the research shows"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Study",
+          "Who",
+          "What they found"
+        ],
+        "rows": [
+          [
+            "Coviello and colleagues, 2005",
+            "Healthy men given testosterone",
+            "Low-dose HCG kept testosterone inside the testes in the normal range, rising with the HCG amount."
+          ],
+          [
+            "Hsieh and colleagues, 2013",
+            "Men on TRT also given low-dose HCG",
+            "No change in semen measures over more than a year of follow-up."
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "These studies are small, and the second looked back at records rather than testing against a placebo. The evidence is promising but limited."
+      },
+      {
+        "type": "h2",
+        "text": "Approval status"
+      },
+      {
+        "type": "p",
+        "text": "In the United States, HCG is FDA approved for a few uses, including low testosterone in men caused by a pituitary problem (secondary hypogonadism), undescended testicles in boys, and ovulation in women. Using it alongside TRT to protect testicular size and fertility is off-label, which means a clinician may prescribe it based on the evidence, but it isn't a labeled use."
+      },
+      {
+        "type": "p",
+        "text": "HCG is not a weight-loss treatment. The FDA label states it has not been shown to help treat obesity."
+      },
+      {
+        "type": "p",
+        "text": "Since 2020, the FDA has regulated HCG as a biologic. That changed which pharmacies can supply it, and availability can still vary by state. Your care team can tell you what applies where you live."
+      },
+      {
+        "type": "h2",
+        "text": "Possible side effects"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Headache, tiredness, irritability or restlessness",
+          "Low mood",
+          "Fluid retention and swelling",
+          "Breast tenderness or breast tissue growth in men",
+          "Pain or irritation at the injection site",
+          "Allergic reactions, which are rare"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "HCG raises your own testosterone, which can raise estradiol too. Your hormone specialist watches this on your labs."
+      },
+      {
+        "type": "h2",
+        "text": "If you're thinking about HCG with TRT"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Tell your hormone specialist if you want children now or later. Guidelines say men actively trying to conceive should not use testosterone therapy.",
+          "Ask about a fertility check before starting TRT, such as FSH and a semen analysis.",
+          "Follow your treatment plan for how much and how often. Don't change it on your own.",
+          "After mixing, keep HCG refrigerated and out of direct light, as your treatment plan says."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Why take HCG with TRT?",
+        "a": "TRT lowers the signal that tells the testes to work. HCG acts like that signal, so some men use it to help keep testicular size and sperm production."
+      },
+      {
+        "q": "Is HCG a peptide?",
+        "a": "Not exactly. HCG is a glycoprotein hormone made of an alpha and a beta subunit, larger and more complex than a simple peptide."
+      },
+      {
+        "q": "Is HCG FDA approved for TRT?",
+        "a": "No. HCG is FDA approved for other uses, including low testosterone caused by a pituitary problem. Using it with TRT is off-label."
+      },
+      {
+        "q": "Does HCG prevent testicular shrinkage on TRT?",
+        "a": "Small studies show low-dose HCG can keep testosterone inside the testes in the normal range, which supports testicular size. Results vary, and it isn't guaranteed."
+      },
+      {
+        "q": "Does HCG need to be refrigerated?",
+        "a": "After it is mixed, yes. Keep it in the fridge and out of direct light, and follow your treatment plan."
+      },
+      {
+        "q": "Is HCG used for weight loss?",
+        "a": "No. The FDA label says HCG has not been shown to help with weight loss."
+      }
+    ],
+    "cta": {
+      "heading": "Planning for fertility on TRT?",
+      "text": "WRC’s hormone specialists talk through your goals, including fertility, before setting a plan. Take [the 90-second quiz](/#GetStarted) to see whether WRC is a fit."
+    },
+    "sources": [
+      {
+        "label": "Coviello 2005, J Clin Endocrinol Metab",
+        "href": "https://pubmed.ncbi.nlm.nih.gov/15713727/"
+      },
+      {
+        "label": "Hsieh 2013, J Urol",
+        "href": "https://pubmed.ncbi.nlm.nih.gov/23260550/"
+      },
+      {
+        "label": "Pregnyl prescribing information, Organon",
+        "href": "https://www.organon.com/product/usa/pi_circulars/p/pregnyl/pregnyl_pi.pdf"
+      },
+      {
+        "label": "Chorionic gonadotropin label, FDA",
+        "href": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2011/017067s057lbl.pdf"
+      },
+      {
+        "label": "Evaluation and Management of Testosterone Deficiency, AUA Guideline",
+        "href": "https://pubmed.ncbi.nlm.nih.gov/29601923/"
       }
     ]
   }
