@@ -53,6 +53,10 @@ Articles are data. Template, renderer, routing, canonical, sitemap, Article + FA
 5. Accessibility: `npm i --prefix /tmp/axe axe-core && pip install playwright --break-system-packages && python3 -m playwright install chromium` once (if the browser download is blocked, skip this check and say so in the Tracker row), then `python3 ops/axe_one.py <full preview URL>` must print `axe []` and `page scrolls sideways False` for mobile and desktop.
 6. If any check fails and you can't fix it in this run, revert your commit with a new `git revert` commit and push, so the preview stays clean. Log it as "Blocked".
 
+## When AI Studio builds something
+- Push data files first, then check More → Git shows "In sync" with your commit SHA before asking AI Studio to build. If you ask before it pulls, it builds empty shells and the branches diverge.
+- If the Git panel shows "Diverged", never Force push. Choose New branch, put the real content on that branch, merge it into main, then switch the panel back to main.
+
 ## Logging
 - Tracker tab: append one row per page: `[#, "<what>", "Claude (autopilot)", "Done"|"Blocked", {"date":"YYYY-MM-DD"}, "<what changed, what was removed, sources, checks>"]`. Next # = last # + 1.
 - URL map tab: set column A to "DONE" for the row you built (keep the URL). Leave the rest of the row.
