@@ -1,7 +1,7 @@
 /**
  * Article content, carried into the article template word for word.
  * Inline formatting in text: **bold** and [link text](/path/). Nothing else.
- * Batch 2 (Dec 18, 2026): the three approved rewrites from the keyword map, plus the corrected DHEA article and testosterone injections (FAQ page folded in) HCG with TRT, switching TRT clinics, and stopping TRT.
+ * Batch 2 (Dec 18, 2026): the three approved rewrites from the keyword map, plus the corrected DHEA article and testosterone injections (FAQ page folded in) HCG with TRT, switching TRT clinics, stopping TRT, and supplements for women on HRT.
  */
 import type { Article } from "./types";
 
@@ -1257,6 +1257,200 @@ export const ARTICLES_BATCH_2: Article[] = [
       {
         "label": "Evaluation and Management of Testosterone Deficiency, AUA Guideline",
         "href": "https://pubmed.ncbi.nlm.nih.gov/29601923/"
+      }
+    ]
+  },
+  {
+    "slug": "supplements-women-on-hrt",
+    "title": "Supplements for Women on HRT: What the Evidence Supports",
+    "description": "Which supplements make sense with hormone therapy? Calcium, vitamin D, magnesium, omega-3, DIM, ashwagandha and more, rated by evidence, with safety notes.",
+    "h1": "Supplements for Women on HRT: What Helps and What to Skip",
+    "redirectsFrom": [],
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Hormone therapy does the heavy lifting for hot flashes, sleep and bone loss. Supplements can fill real gaps, mainly calcium and vitamin D for bones, but most have modest or limited evidence, and a few can work against your plan."
+      },
+      {
+        "type": "p",
+        "text": "Before you add anything, tell your hormone specialist what you take. Some supplements change hormone levels or affect the liver or thyroid, and that shows up on your labs."
+      },
+      {
+        "type": "h2",
+        "text": "Quick guide"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Supplement",
+          "What it may help",
+          "Evidence",
+          "Note"
+        ],
+        "rows": [
+          [
+            "Calcium",
+            "Bone strength",
+            "Good, if your diet falls short",
+            "Food first. More is not better."
+          ],
+          [
+            "Vitamin D",
+            "Bone strength, with calcium",
+            "Good, if you're low",
+            "Ask for a level check."
+          ],
+          [
+            "Magnesium",
+            "Diet gaps, muscle cramps",
+            "Limited",
+            "Can loosen stools."
+          ],
+          [
+            "Omega-3 (fish oil)",
+            "Heart health",
+            "Mixed",
+            "Didn't prevent heart events in a large trial."
+          ],
+          [
+            "B vitamins",
+            "Diet gaps, B12 if you're low",
+            "Good only if low",
+            "Ask for a B12 check if you're tired."
+          ],
+          [
+            "Probiotics",
+            "Digestion",
+            "Limited",
+            "Effects vary by strain."
+          ],
+          [
+            "Collagen",
+            "Skin, joints",
+            "Limited",
+            "Generally low risk."
+          ],
+          [
+            "CoQ10",
+            "Energy, heart",
+            "Limited",
+            "Can interact with blood thinners."
+          ],
+          [
+            "DIM",
+            "Estrogen metabolism",
+            "Limited",
+            "Can change hormone levels. Ask first."
+          ],
+          [
+            "Ashwagandha",
+            "Stress, sleep",
+            "Some, short term",
+            "Rare liver injury. Thyroid effects."
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "The ones with the best support"
+      },
+      {
+        "type": "p",
+        "text": "**Calcium.** Estrogen helps protect bone, and bone loss speeds up after menopause. Calcium needs rise for women over 50. Food comes first (dairy, fortified foods, leafy greens), and a supplement only fills the gap. Taking more than you need doesn't add benefit."
+      },
+      {
+        "type": "p",
+        "text": "**Vitamin D.** Your body needs vitamin D to absorb calcium. Many women are low, especially in winter. A simple blood test shows your level, so you're not guessing."
+      },
+      {
+        "type": "p",
+        "text": "**Vitamin B12.** Absorption falls with age and with some medicines. If you're tired and your B12 is low, replacing it helps. If it isn't low, extra won't add energy."
+      },
+      {
+        "type": "h2",
+        "text": "The ones with mixed or limited evidence"
+      },
+      {
+        "type": "p",
+        "text": "**Omega-3 (fish oil).** In VITAL, a trial of more than 25,000 adults, fish oil didn't reduce major heart events or cancer overall. Eating fish is still a good habit, but a supplement isn't a must."
+      },
+      {
+        "type": "p",
+        "text": "**Magnesium, probiotics, collagen and CoQ10.** Each has small studies and loyal users, but limited proof of benefit for women on HRT. They're generally low risk. Try one at a time, so you can tell whether it helps."
+      },
+      {
+        "type": "h2",
+        "text": "Ask before taking these"
+      },
+      {
+        "type": "p",
+        "text": "**DIM (diindolylmethane).** DIM comes from vegetables like broccoli and is sold to \"balance estrogen.\" Small studies show it changes how the body breaks down estrogen, but its effects aren't well understood. On HRT, that can muddy your labs and your plan, so ask your hormone specialist first."
+      },
+      {
+        "type": "p",
+        "text": "**Ashwagandha.** Small studies suggest it may ease stress and help sleep in the short term. It has been linked to rare cases of liver injury, it can affect the thyroid, and its long-term safety isn't known. Avoid it if you have liver or thyroid problems."
+      },
+      {
+        "type": "h2",
+        "text": "A simple approach"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Start with food, sleep and strength training, which support bone, mood and energy.",
+          "Check vitamin D and B12 instead of guessing.",
+          "Add one supplement at a time and give it a few weeks.",
+          "Choose products tested by an independent lab, since quality varies.",
+          "Bring your list to every visit with your hormone specialist."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What supplements should I take with HRT?",
+        "a": "The best-supported are calcium and vitamin D for bone, when your diet or levels fall short. Most others have limited evidence. Your hormone specialist can help you choose."
+      },
+      {
+        "q": "Do I need calcium if I'm on HRT?",
+        "a": "Hormone therapy helps protect bone, but you still need enough calcium. Get it from food first, and use a supplement only to fill the gap."
+      },
+      {
+        "q": "Is DIM safe with HRT?",
+        "a": "DIM can change how your body processes estrogen, and its effects aren't well understood. Ask your hormone specialist before taking it."
+      },
+      {
+        "q": "Can I take ashwagandha on HRT?",
+        "a": "It may help with stress and sleep short term, but it has been linked to rare liver injury and can affect the thyroid. Ask first, and avoid it with liver or thyroid problems."
+      }
+    ],
+    "cta": {
+      "heading": "Want a plan that looks at the whole picture?",
+      "text": "WRC’s hormone specialists review your symptoms, labs and everything you take. Take [the 90-second quiz](/#GetStarted) to see whether WRC is a fit."
+    },
+    "sources": [
+      {
+        "label": "Calcium fact sheet, NIH Office of Dietary Supplements",
+        "href": "https://ods.od.nih.gov/factsheets/Calcium-Consumer/"
+      },
+      {
+        "label": "Vitamin D fact sheet, NIH Office of Dietary Supplements",
+        "href": "https://ods.od.nih.gov/factsheets/VitaminD-Consumer/"
+      },
+      {
+        "label": "Manson 2019, VITAL omega-3 results, NEJM",
+        "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6392053"
+      },
+      {
+        "label": "Diindolylmethane, Memorial Sloan Kettering",
+        "href": "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/diindolylmethane"
+      },
+      {
+        "label": "Ashwagandha fact sheet, NIH Office of Dietary Supplements",
+        "href": "https://ods.od.nih.gov/factsheets/ashwagandha-consumer/"
+      },
+      {
+        "label": "Ashwagandha, LiverTox, NIH",
+        "href": "https://www.ncbi.nlm.nih.gov/books/NBK548536/"
       }
     ]
   }
